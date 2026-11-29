@@ -71,19 +71,19 @@ def page(title, docs_by_lang, ids, version):
         body += "</section>"
     return f"""<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)} — WAESNA</title>
+<title>{html.escape(title)} — Waesna</title>
 <meta name="robots" content="index,follow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 <style>{style()}</style></head><body>
-<nav class="nav on"><div class="wrap"><a class="logo" href="./"><img src="assets/waesna-mark.png" alt="" width="704" height="466">WAESNA</a><a class="back" href="./">← Ana sayfa</a></div></nav>
+<nav class="nav on"><div class="wrap"><a class="logo" href="./"><img src="assets/waesna-mark.png" alt="" width="704" height="466">Waesna</a><a class="back" href="./">← Ana sayfa</a></div></nav>
 <main><p class="mono">VoyagerOne</p><h1>{html.escape(title)}</h1>
 <p class="meta">Yürürlük / effective: {version} · Eray Mert Özüduru · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 <div class="langbar"><a href="#tr">Türkçe</a><a href="#en">English</a></div>
 {body}</main>
-<footer><span>© 2026 WAESNA</span><span><a href="privacy.html">Gizlilik</a> · <a href="terms.html">Koşullar</a></span></footer>
+<footer><span>© 2026 Waesna</span><span><a href="privacy.html">Gizlilik</a> · <a href="terms.html">Koşullar</a></span></footer>
 </body></html>"""
 
 

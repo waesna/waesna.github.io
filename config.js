@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════════════
-   WAESNA — SİTE AYARLARI
+   Waesna — SİTE AYARLARI
    Düzenlemen gereken TEK dosya burasıdır. Kaydet, sonra:
        git add -A && git commit -m "ayarlar" && git push
    1–2 dakika içinde site güncellenir.
