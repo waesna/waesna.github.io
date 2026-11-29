@@ -3,16 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VoyagerOne — Bilgisayarında çalışan yapay zekâ · WAESNA</title>
-<meta name="description" content="VoyagerOne; macOS, Windows ve Linux için yapay zekâ çalışma alanı. Yerel modelle internetsiz çalışır, Word/Excel/PDF üretir, abonelik yok.">
-<meta name="theme-color" content="#FFFFFF">
+<title>VoyagerOne – Yerel yapay zekâ asistanı | Wasna</title>
+<meta name="description" content="VoyagerOne cihazınızda yerel olarak çalışan yapay zekâ asistanıdır. Planlar tek seferlik ödemedir. macOS, Windows ve Linux.">
+<meta name="theme-color" content="#F4F4F4">
 <link rel="canonical" href="https://waesna.github.io/voyagerone.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="VoyagerOne — AI that runs on your computer">
-<meta property="og:description" content="Works offline with a local model, creates Word/Excel/PDF files, no subscription.">
-<meta property="og:url" content="https://waesna.github.io/">
+<meta property="og:title" content="WAESNA – Technology is yours">
+<meta property="og:description" content="Software that keeps your data on your own device, with one-time licensing. Product: VoyagerOne.">
+<meta property="og:url" content="https://waesna.github.io/voyagerone.html">
 <meta property="og:image" content="https://waesna.github.io/assets/voyagerone-og.png">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/voyagerone-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/voyagerone-apple-touch.png">
 <script type="application/ld+json">
@@ -20,275 +19,134 @@
  "applicationCategory":"ProductivityApplication","offers":{"@type":"Offer","price":"149","priceCurrency":"USD"},
  "publisher":{"@type":"Organization","name":"WAESNA","url":"https://waesna.github.io/"}}
 </script>
-<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="preload" href="assets/fonts/Waesna-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/home.css">
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<a class="skip" href="#urun" data-t="skip">İçeriğe geç</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <symbol id="vm" viewBox="0 0 100 100"><path d="M0 9.3L30.72 9.3L66.82 66.37L52.8 90.69Z" fill="currentColor"/><path d="M60.54 9.97L100 9.97L81.84 41.36Z" fill="currentColor"/></symbol>
+  <symbol id="vm" viewBox="0 0 100 100"><path d="M0 9.3L30.72 9.3L66.82 66.37L52.8 90.69Z"/><path d="M60.54 9.97L100 9.97L81.84 41.36Z"/></symbol>
+  <symbol id="ck" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8"/><path d="M4.4 8.2l2.4 2.4 4.8-5" fill="none" stroke="#fff" stroke-width="1.7"/></symbol>
 </defs></svg>
 
-<nav class="nav" id="nav"><div class="wrap">
-  <a class="logo" href="index.html"><img src="assets/waesna-mark.png" alt="" width="704" height="389">WAESNA</a>
-  <div class="nav-links">
-    <a href="#genel" data-t="nav.overview">Genel bakış</a><a href="#urun" data-t="nav.features">Özellikler</a>
-    <a href="#fiyat" data-t="nav.pricing">Fiyatlar</a><a href="#indir" data-t="nav.download">İndir</a><a href="#sss" data-t="nav.faq">SSS</a>
-  </div>
-  <div class="lang" role="group" aria-label="Language"><button data-lang="tr">TR</button><button data-lang="en">EN</button></div>
-  <a class="btn solid" href="#indir" data-t="cta.try">Ücretsiz deneyin</a>
-</div></nav>
-
-<header class="hero" id="top">
-  <svg class="ghost vg" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 9.3L30.72 9.3L66.82 66.37L52.8 90.69Z"/><path d="M60.54 9.97L100 9.97L81.84 41.36Z"/></svg>
-  <div class="wrap">
-    <h1 class="d" data-th="hero.title">VoyagerOne,<br>masaüstü yapay zekâ<br>uygulaması.</h1>
-    <div class="hero-row">
-      <div>
-        <p class="lead" data-t="hero.lead">VoyagerOne; Windows, macOS ve Linux için geliştirilmiş bir yapay zekâ uygulamasıdır. Metin yazar, belge hazırlar, kod çalıştırır. Yerel modelle internet bağlantısı olmadan kullanılabilir.</p>
-        <div class="cta"><a class="btn solid" href="#indir" data-t="cta.try">Ücretsiz deneyin</a><a class="btn line" href="#fiyat" data-t="cta.pricing">Fiyatlar</a></div>
-      </div>
-      <ul class="facts"><li data-t="trust.1">Tek seferlik lisans</li><li data-t="trust.2">7 gün ücretsiz deneme</li><li data-t="trust.3">Windows, macOS, Linux</li><li data-t="trust.4">Veriler bilgisayarınızda</li></ul>
-    </div>
-
-    <div class="win" id="win" data-net="on" role="group" aria-label="VoyagerOne">
-      <div class="win-bar">
-        <span class="win-title"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#vm"/></svg>VoyagerOne</span>
-        <span class="win-hint" data-t="demo.hint">Ağ anahtarını deneyin.</span>
-        <button class="sw" id="netSw" type="button" role="switch" aria-checked="true"><span data-t="demo.net">Ağ</span><i class="sw-track"><i class="sw-knob"></i></i><b class="sw-state" id="netState" data-t="demo.net.on">bağlı</b></button>
-      </div>
-      <div class="win-body">
-        <div class="win-side" aria-hidden="true"><p class="on" data-t="demo.c1">Satış raporu</p><p data-t="demo.c2">Yedekleme betiği</p><p data-t="demo.c3">Sözleşme özeti</p></div>
-        <div class="win-chat">
-          <div class="msg u m1" data-t="demo.user">Bu satış verilerinden bir Excel raporu hazırla</div>
-          <div class="msg a m2"><span data-t="demo.ai">Rapor hazır.</span>
-            <div class="file"><i>XLSX</i><div><b data-t="demo.f1">satis-raporu.xlsx</b><span data-t="demo.saved">Çalışma klasörüne kaydedildi</span></div></div></div>
-          <div class="msg u m3" data-t="demo.user2">Aynısını sunuma da dönüştür</div>
-          <div class="msg a m4"><div class="file" style="margin-top:0"><i>PPTX</i><div><b data-t="demo.f2">sunum.pptx</b><span data-t="demo.ready">Hazır</span></div></div></div>
-          <div class="msg offnote m5" data-t="demo.offnote">Bağlantı yok, işlem devam ediyor.</div>
-        </div>
-      </div>
-      <div class="win-foot"><span data-t="demo.model">Model: yerel</span><span><span data-t="demo.out">Giden veri</span>: 0 B</span></div>
-    </div>
-  </div>
+<a class="skip" href="#planlar" data-t="skip">İçeriğe geç</a>
+<header class="bar on fixed" id="bar">
+  <a class="brand" href="index.html"><img src="assets/waesna-mark.png" alt="" width="704" height="466">Wasna</a>
+  <nav>
+    <a href="voyagerone.html">VoyagerOne</a>
+    <a href="#planlar" data-t="nav.plans">Planlar</a>
+    <a href="#indir" data-t="nav.download">İndir</a>
+    <span class="lang" role="group" aria-label="Language"><button data-lang="tr">TR</button><button data-lang="en">EN</button></span>
+  </nav>
 </header>
 
-<section id="genel">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="ov.h">Genel bakış</h2></div>
-    <div class="ov"><p data-t="ov.p1">VoyagerOne, yapay zekâ modelleriyle çalışmak için tek bir masaüstü uygulaması sunar. Uygulamada sohbet edebilir, Word, Excel, PowerPoint ve PDF dosyası hazırlayabilir, bilgisayarınızdaki dosyaları okuyup düzenleyebilir, Python ve JavaScript kodu çalıştırabilirsiniz.</p><p data-t="ov.p2">Kullanacağınız modeli siz seçersiniz: Ollama ile bilgisayarınızda çalışan yerel bir model ya da kendi API anahtarınızla Google Gemini, OpenAI veya Anthropic. Sohbetler, projeler ve dosyalar yalnızca bilgisayarınızda saklanır.</p></div>
+<main>
+<section class="s cool" id="yerel">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="loc.h">Yapay Zeka<br>Sizin Bilgisayarınızda.</h2><p data-th="loc.p">Voyager Cihazınızda<br>Yerel Olarak Çalışır.</p></div>
+    <div class="art a-lap" aria-hidden="true"><div class="screen"><svg viewBox="0 0 100 100"><use href="#vm"/></svg></div><div class="base"></div></div>
   </div>
 </section>
 
-<section id="urun" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="feat.h">Özellikler</h2></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="f1.h">Yerel ve bulut modeller</h3><p data-t="f1.p">Ollama kuruluysa model bilgisayarınızda çalışır ve mesajlarınız cihazdan çıkmaz. İsterseniz kendi Gemini, OpenAI veya Anthropic anahtarınızı girebilirsiniz.</p></div>
-      <div class="row"><h3 data-t="f2.h">Çok aşamalı çalışma düzeni</h3><p data-t="f2.p">Karmaşık işlerde planlama, mühendislik ve kalite ajanları sırayla çalışır (toplam 72 ajan). Yanıt beş ayrı denetimden geçer.</p></div>
-      <div class="row"><h3 data-t="f3.h">Belge üretimi</h3><p data-t="f3.p">Word, Excel, PowerPoint, PDF, SVG ve 3D model dosyalarını sohbet içinden oluşturur.</p></div>
-      <div class="row"><h3 data-t="f4.h">Dosya ve komut işlemleri</h3><p data-t="f4.p">Terminal komutu çalıştırır; dosya okur, yazar, düzenler ve arar. Her işlemden önce işletim sisteminin onay penceresi açılır.</p></div>
-      <div class="row"><h3 data-t="f5.h">Kod çalıştırma</h3><p data-t="f5.p">Python ve JavaScript kodu ayrı ve sınırlandırılmış bir süreçte çalışır. Paket kurulumu yapılır, çıktı ekranda gösterilir.</p></div>
-      <div class="row"><h3 data-t="f6.h">Sesle yazdırma</h3><p data-t="f6.p">Mikrofona konuşursunuz; konuşma tanıma bilgisayarınızda çalışır. Ses kaydı hiçbir yere gönderilmez.</p></div>
+<section class="s cool" id="is">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="do.h">Sadece cevap vermez,<br>işinizi yapar.</h2><p data-th="do.p">VoyagerOne, bilgisayarınızı kontrol ederek<br>işlerinizi otomatik olarak tamamlar.</p></div>
+    <svg class="art a-done" viewBox="0 0 220 160" aria-hidden="true">
+      <g class="speed"><path d="M18 60h56"/><path d="M4 80h70"/><path d="M30 100h44"/></g>
+      <circle class="ring" cx="146" cy="80" r="56"/><path class="tick" d="M120 80l19 20 34-38"/>
+    </svg>
+  </div>
+</section>
+
+<section class="s cool" id="uzmanlar">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="ex.h">Bilgisayarınızda<br>72 Farklı Uzman<br>Aynı Anda Çalışsın.</h2><p data-th="ex.p">Tek tıkla emrinize amade<br>72 kişilik bir dijital ekip.</p></div>
+    <div class="art a-hub" aria-hidden="true">
+      <svg class="orbit" viewBox="0 0 100 80" preserveAspectRatio="none"><ellipse cx="50" cy="40" rx="42" ry="32"/><ellipse cx="50" cy="40" rx="47" ry="20" transform="rotate(-14 50 40)"/></svg>
+      <div class="tile core"><svg viewBox="0 0 100 100"><use href="#vm"/></svg></div>
+      <span class="node" style="--x:58%;--y:7%"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg></span>
+      <span class="node" style="--x:87%;--y:19%"><svg viewBox="0 0 24 24"><path d="M5 20v-6M11 20V9M17 20V4M3 20h18"/></svg></span>
+      <span class="node" style="--x:94%;--y:52%"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg></span>
+      <span class="node" style="--x:79%;--y:84%"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-6 11h16L14 9V3M7.5 15h9"/></svg></span>
+      <span class="node" style="--x:47%;--y:92%"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg></span>
+      <span class="node" style="--x:18%;--y:77%"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span>
+      <span class="node" style="--x:5%;--y:48%"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H10l-6 4zM8 9h8M8 13h5"/></svg></span>
+      <span class="node" style="--x:20%;--y:17%"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c3 0 1-4 3.5-4H18a3 3 0 0 0 3-3c0-6-4-11-9-11zM7.5 11h.1M11 7.5h.1M15.5 9h.1"/></svg></span>
     </div>
   </div>
 </section>
 
-<section id="kullanim" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="use.h">Neler yapabilirsiniz</h2><p data-t="use.lead">Aşağıdakiler VoyagerOne'ın günlük işlerde en çok kullanıldığı alanlardır.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="u1.h">Rapor ve sunum hazırlama</h3><p data-t="u1.p">Konuyu yazarsınız; Excel tablosu, Word raporu ve PowerPoint sunumu bilgisayarınızdaki klasöre kaydedilir.</p></div>
-      <div class="row"><h3 data-t="u2.h">Yazılım geliştirme</h3><p data-t="u2.p">Kod yazar, hata ayıklar, çalıştırır ve proje dosyalarını düzenler. Python ve JavaScript doğrudan uygulamada denenebilir.</p></div>
-      <div class="row"><h3 data-t="u3.h">Belge okuma ve özetleme</h3><p data-t="u3.p">Bir klasördeki PDF, Word ve metin dosyalarını okuyup özetler, karşılaştırır veya başka biçime çevirir.</p></div>
-      <div class="row"><h3 data-t="u4.h">Gizli belgelerle çalışma</h3><p data-t="u4.p">Sözleşme, müşteri verisi veya iç yazışma gibi belgeler yerel modelle işlenir; hiçbir şey bilgisayardan çıkmaz.</p></div>
-      <div class="row"><h3 data-t="u5.h">Araştırma</h3><p data-t="u5.p">Web araması ve sayfa okuma yalnızca siz izin verdiğinizde çalışır. Sonuçlar kaynaklarıyla birlikte sohbete eklenir.</p></div>
-      <div class="row"><h3 data-t="u6.h">Sesle yazdırma</h3><p data-t="u6.p">Mikrofona konuşursunuz, metin sohbete yazılır. Konuşma tanıma bilgisayarınızda çalışır.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="ekran" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="shot.h">Uygulamadan bir görüntü</h2></div>
-    <figure class="shot"><img src="assets/ui-sohbet.png" width="800" height="500" loading="lazy" alt="VoyagerOne sohbet ekranı: Python betiği içeren bir yanıt" data-alt="shot.alt"><figcaption data-t="shot.cap">Sohbet ekranı. Kod bloklarında Kopyala, Çalıştır ve Tuvalde aç düğmeleri bulunur.</figcaption></figure>
-  </div>
-</section>
-
-<section id="model" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head wide"><h2 data-t="mdl.h">Yerel modeller ve donanım</h2><p data-t="mdl.lead">VoyagerOne yerel modelleri Ollama üzerinden çalıştırır. Ollama'nın desteklediği modeller (Llama, Qwen, Gemma, Mistral ve diğerleri) uygulamada listelenir ve seçilebilir; GGUF dosyaları Ollama'ya aktarıldığında kullanılabilir. Uygulama bilgisayarınızın RAM miktarına bakıp uygun model boyutunu önerir. Önerilen başlangıç modeli qwen2.5-coder'dır.</p></div>
-    <div style="overflow-x:auto"><table class="cmp mdl">
-      <thead><tr><th data-t="mdl.c1">Katman</th><th data-t="mdl.c2">Model boyutu</th><th data-t="mdl.c3">En az RAM</th><th data-t="mdl.c4">İndirme boyutu</th><th data-t="mdl.c5">Uygun işler</th></tr></thead>
-      <tbody><tr><th scope="row">Nano</th><td>3B</td><td data-t="mdl.r1r">8 GB'ın altı</td><td>2,2 GB</td><td data-t="mdl.r1">Eski makineler ve dizüstüler: kısa sohbet, küçük düzeltmeler</td></tr><tr><th scope="row">Lite</th><td>7–8B</td><td>8 GB</td><td>4,7 GB</td><td data-t="mdl.r2">Günlük kullanım, tek dosyalık işler</td></tr><tr><th scope="row">Core</th><td>14B</td><td>16 GB</td><td>9 GB</td><td data-t="mdl.r3">Çok dosyalı görevler, kapsamlı düzenleme</td></tr><tr><th scope="row">Pro</th><td>32B</td><td>32 GB</td><td>19 GB</td><td data-t="mdl.r4">Mimari kararlar, uçtan uca uygulama üretimi</td></tr><tr><th scope="row">Max</th><td>70B</td><td>64 GB</td><td>40 GB</td><td data-t="mdl.r5">Uzun bağlam, derin muhakeme</td></tr><tr><th scope="row">Ultra</th><td>120B (MoE)</td><td>128 GB</td><td>65 GB</td><td data-t="mdl.r6">İş istasyonu: yoğun paralel çalışma</td></tr></tbody>
-    </table></div>
-    <p class="cmp-note" data-t="mdl.note">Boyutlar Q4_K_M niceleme içindir. Bağlam penceresi, en küçük katmanda 8 bin, en büyük katmanlarda 131 bin token'dır. GPU zorunlu değildir: Ollama uyumlu bir GPU bulursa kullanır, bulamazsa işlemciyle çalışır ve yanıtlar daha yavaş olur.</p>
-    <h3 class="adv-h" data-t="mdl.adv.h">Bulut hizmetlerinden farkları</h3>
-    <ul class="adv"><li data-t="mdl.a1">Yerel modelde mesajlarınız, sohbetleriniz ve dosyalarınız bilgisayarınızdan çıkmaz.</li><li data-t="mdl.a2">Aylık ücret yoktur; tek seferlik lisans ve 1.x güncellemeleri ücretsizdir.</li><li data-t="mdl.a3">Yerel modelle internet bağlantısı olmadan çalışır.</li><li data-t="mdl.a4">Dosya okuyup düzenleyebilir, komut ve kod çalıştırabilir; her işlemde onayınız istenir.</li><li data-t="mdl.a5">Modeli siz seçersiniz: yerel model ya da kendi Gemini, OpenAI veya Anthropic anahtarınız.</li><li data-t="mdl.a6">Sınırı da belirtelim: yerel modeller en büyük bulut modellerinden küçüktür. Zor işlerde bulut anahtarınızı kullanabilirsiniz.</li></ul>
-  </div>
-</section>
-
-<section id="karsilastir">
-  <div class="wrap">
-    <div class="cost">
-      <div>
-        <h2 data-t="cost.h">Maliyet karşılaştırması</h2>
-        <p class="lead" data-t="cost.p">Aylık 20 dolarlık bir yapay zekâ aboneliği, 8. ayda VoyagerOne Pro'nun tek seferlik fiyatını ($149) geçer. 36 ayın sonunda aradaki fark 571 dolardır.</p>
-      </div>
-      <svg class="chart io" id="chart" viewBox="0 0 900 390" role="img" data-aria="cost.alt" aria-label="">
-        <polygon class="gap" points="225.5,267.9 860,30 860,267.9"/>
-        <line class="tick" x1="60" y1="30" x2="860" y2="30"/>
-        <line class="ax" x1="60" y1="330" x2="860" y2="330"/>
-        <path class="l" style="--len:860" d="M60 330L860 30" stroke-width="2.5"/>
-        <path class="l" style="--len:800" d="M60 267.9L860 267.9" stroke-width="9"/>
-        <circle class="lab" cx="225.5" cy="267.9" r="9" fill="#fff" stroke="#000" stroke-width="3"/>
-        <text class="big lab" x="860" y="14" text-anchor="end">$720</text>
-        <text class="big lab" x="860" y="248" text-anchor="end">$149</text>
-        <text class="lab" x="236" y="305" data-t="cost.cross">8. ayda eşitlenir</text>
-        <text class="lab" x="640" y="172" data-t="cost.gap">$571 fark</text>
-        <text x="60" y="366" data-t="cost.m0">Başlangıç</text>
-        <text x="327" y="366" text-anchor="middle" data-t="cost.m12">1. yıl</text>
-        <text x="593" y="366" text-anchor="middle" data-t="cost.m24">2. yıl</text>
-        <text x="860" y="366" text-anchor="end" data-t="cost.m36">3. yıl</text>
-        <text class="lab" x="60" y="246" font-weight="600" fill="#000" data-t="cost.own">VoyagerOne Pro</text>
-        <text class="lab" x="400" y="170" text-anchor="middle" transform="rotate(-19 400 170)" data-t="cost.sub">Aylık abonelik</text>
-      </svg>
-    </div>
-    <table class="cmp">
-      <thead><tr><th></th><th data-t="cmp.col1">Aylık abonelik (örnek)</th><th data-t="cmp.col2">VoyagerOne Pro</th></tr></thead>
-      <tbody>
-        <tr><td data-t="cmp.r1">Ödeme</td><td data-t="cmp.r1a">Her ay</td><td data-t="cmp.r1b">Tek seferlik</td></tr>
-        <tr><td data-t="cmp.r2">3 yıllık maliyet (aylık $20 varsayımıyla)</td><td data-t="cmp.r2a">$720</td><td data-t="cmp.r2b">$149</td></tr>
-        <tr><td data-t="cmp.r3">Sohbet ve dosyaların yeri</td><td data-t="cmp.r3a">Sağlayıcının sunucusu</td><td data-t="cmp.r3b">Bilgisayarınız</td></tr>
-        <tr><td data-t="cmp.r4">İnternetsiz kullanım</td><td data-t="cmp.r4a">Yok</td><td data-t="cmp.r4b">Var (yerel modelle)</td></tr>
-        <tr><td data-t="cmp.r5">Belge çıktısı</td><td data-t="cmp.r5a">Kopyala ve yapıştır</td><td data-t="cmp.r5b">Word, Excel, PowerPoint, PDF dosyası</td></tr>
-      </tbody>
-    </table>
-    <p class="cmp-note" data-t="cmp.note">Bulut modeli kullanırsanız sağlayıcının API ücreti ayrıca uygulanır. Yerel modelde ek ücret yoktur.</p>
-  </div>
-</section>
-
-<section id="nasil" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="how.h">Kurulum</h2></div>
-    <div class="steps">
-      <div class="step"><h3 data-t="s1.h">Uygulamayı indirin</h3><p data-t="s1.p">Kurulum sihirbazı gerekli bileşenleri indirir ve mikrofonu test eder.</p></div>
-      <div class="step"><h3 data-t="s2.h">Modeli seçin</h3><p data-t="s2.p">Ollama kuruluysa yerel modeller otomatik bulunur. Bulut modeli için kendi API anahtarınızı girersiniz.</p></div>
-      <div class="step"><h3 data-t="s3.h">Kullanmaya başlayın</h3><p data-t="s3.p">Lisans satın aldığınızda anahtarı Ayarlar → Lisans bölümüne girmeniz yeterlidir.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="teknik" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="spec.h">Sistem gereksinimleri</h2></div>
-    <dl class="spec">
-      <div><dt data-t="sp1.t">İşletim sistemi</dt><dd data-t="sp1.d">macOS 11 veya üzeri (Apple Silicon), Windows 10/11 (64 bit), Linux (64 bit)</dd></div><div><dt data-t="sp2.t">Kurulum boyutu</dt><dd data-t="sp2.d">Yaklaşık 85 MB. Sesle yazdırma modeli ilk açılışta ayrıca indirilir (yaklaşık 45 MB).</dd></div>
-      <div><dt data-t="sp3.t">Yapay zekâ sağlayıcıları</dt><dd data-t="sp3.d">Ollama (yerel), Google Gemini, OpenAI ve uyumlu uç noktalar, Anthropic Claude</dd></div><div><dt data-t="sp4.t">Veri konumu</dt><dd data-t="sp4.d">Sohbetler, projeler ve dosyalar yalnızca bu bilgisayarda saklanır.</dd></div>
-      <div><dt data-t="sp7.t">Bellek (RAM)</dt><dd data-t="sp7.d">Yerel modelle kullanım için önerilen minimum: 24 GB. Daha az RAM'de uygulama çalışır, ancak yalnızca küçük modeller (Nano ve Lite) seçilebilir.</dd></div>
-      <div><dt data-t="sp5.t">Arayüz dili</dt><dd data-t="sp5.d">Türkçe ve İngilizce</dd></div><div><dt data-t="sp6.t">Lisans</dt><dd data-t="sp6.d">Tek seferlik ödeme, süresiz kullanım. İlk etkinleştirme için internet bağlantısı gerekir, sonrasında uygulama çevrimdışı çalışır.</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="fiyat" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="price.h">Fiyatlar</h2><p data-t="price.lead">Tüm planlar tek seferlik ödemedir ve süresizdir. Vergi, ödeme sayfasında bulunduğunuz ülkeye göre eklenir. Ödemeden sonra lisans anahtarı e-postanıza gönderilir.</p></div>
+<section class="s cool plans-s" id="planlar">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="plans-wrap">
+    <h2 data-t="pl.h">Planlarımız</h2>
+    <p class="sub" data-t="pl.p">İhtiyaçlarınıza en uygun planı seçin.</p>
     <div class="plans">
-      <div class="plan"><p class="pname" data-t="p0.k">Deneme</p><div class="price"><b data-t="p0.p">Ücretsiz</b><span data-t="p0.s">7 gün, tam sürüm</span></div>
-        <ul><li data-t="p0.1">Tüm özellikler açık</li><li data-t="p0.2">Kart bilgisi istenmez</li></ul><a class="btn line" href="#indir" data-t="p0.b">İndir</a></div>
-      <div class="plan hl"><p class="pname">Pro</p><div class="price">$149<span data-t="p1.s">1 kullanıcı, süresiz</span></div>
-        <ul><li data-t="p1.1">Sınırsız kullanım</li><li data-t="p1.2">72 ajanlı tam çalışma düzeni</li><li data-t="p1.3">VoyagerOne API</li></ul><button class="btn solid" data-buy="pro"><span data-t="buy">Satın al</span></button></div>
-      <div class="plan"><p class="pname">Team</p><div class="price">$599<span data-t="p2.s">5 kullanıcı, süresiz</span></div>
-        <ul><li data-t="p2.1">Pro'daki her şey</li><li data-t="p2.2">Organizasyon yönetimi</li><li data-t="p2.3">Üye yetkileri</li></ul><button class="btn line" data-buy="team"><span data-t="buy">Satın al</span></button></div>
-      <div class="plan"><p class="pname">Company</p><div class="price">$2,499<span data-t="p3.s">60 kullanıcı, süresiz</span></div>
-        <ul><li data-t="p3.1">Team'deki her şey</li><li data-t="p3.2">60 koltuk</li><li data-t="p3.3">Öncelikli destek</li></ul><button class="btn line" data-buy="company"><span data-t="buy">Satın al</span></button></div>
+      <article class="plan">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Free</h3>
+        <p class="price"><b>0 $</b><span data-t="pl.free.s">7 gün deneme</span></p>
+        <ul>
+          <li data-t="f.chat">Sohbet</li><li data-t="f.web">Web araması</li><li data-t="f.key">Kendi API anahtarınla model seçme</li>
+          <li data-t="f.export">Dışa aktarma</li><li data-t="f.quota">3 saatte 20.000 token</li><li data-t="f.nocard">Kart bilgisi istenmez</li>
+        </ul>
+        <a class="btn line" href="#indir" data-t="pl.start">Başla</a>
+      </article>
+      <article class="plan hl">
+        <p class="badge" data-t="pl.popular">En Popüler</p>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l4 6-10 11L2 10zM2 10h20M9 4l-1 6 4 11 4-11-1-6"/></svg>
+        <h3>Pro</h3>
+        <p class="price"><b>149 $</b><span data-t="pl.pro.s">tek seferlik · 1 kullanıcı</span></p>
+        <ul>
+          <li data-t="f.chat">Sohbet</li><li data-t="f.web">Web araması</li><li data-t="f.key">Kendi API anahtarınla model seçme</li>
+          <li data-t="f.export">Dışa aktarma</li><li data-t="f.unlimited">Sınırsız kullanım</li><li data-t="f.pipeline">Çok ajanlı tam çalışma düzeni</li>
+          <li data-t="f.api">VoyagerOne API</li><li data-t="f.lifetime">Süresiz lisans</li>
+        </ul>
+        <button type="button" class="btn solid" data-buy="pro" data-t="pl.buy">Satın Al</button>
+      </article>
+      <article class="plan">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M6 20c0-4 2.5-6 6-6s6 2 6 6M5 12a2.4 2.4 0 1 1 1.6-4.2M19 12a2.4 2.4 0 1 0-1.6-4.2M2 18c0-2.5 1-4 3.5-4.2M22 18c0-2.5-1-4-3.5-4.2"/></svg>
+        <h3>Team</h3>
+        <p class="price"><b>599 $</b><span data-t="pl.team.s">tek seferlik · 5 kullanıcı</span></p>
+        <ul>
+          <li data-t="f.allpro">Pro'daki her şey</li><li data-t="f.seats5">5 kullanıcı</li><li data-t="f.org">Organizasyon yönetimi</li>
+          <li data-t="f.roles">Admin ve kullanıcı rolleri</li><li data-t="f.perms">Üye bazında yetkilendirme</li>
+        </ul>
+        <button type="button" class="btn line" data-buy="team" data-t="pl.buy">Satın Al</button>
+      </article>
+      <article class="plan">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h10v17M14 9h6v12M2 21h20M7 8h1M10 8h1M7 12h1M10 12h1M7 16h1M10 16h1M17 13h.1M17 17h.1"/></svg>
+        <h3>Company</h3>
+        <p class="price"><b data-t="pl.co.price">2.499 $</b><span data-t="pl.co.s">tek seferlik · 60 kullanıcı</span></p>
+        <ul>
+          <li data-t="f.allpro">Pro'daki her şey</li><li data-t="f.allteam">Team'deki her şey</li><li data-t="f.seats60">60 kullanıcı</li>
+          <li data-t="f.org">Organizasyon yönetimi</li><li data-t="f.rolemgmt">Rol ve yetki yönetimi</li>
+        </ul>
+        <button type="button" class="btn line" data-buy="company" data-t="pl.buy">Satın Al</button>
+      </article>
     </div>
   </div>
 </section>
-
-<section id="guvenlik" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="sec.h">Güvenlik ve gizlilik</h2><p data-t="sec.lead">Bir yapay zekâ uygulaması dosyalarınıza eriştiği için sınırlarını açıkça belirtiyoruz.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="g1.h">Her işlem için onay</h3><p data-t="g1.p">Komut çalıştırma, dosya yazma ve silme gibi işlemlerden önce işletim sisteminin onay penceresi açılır.</p></div>
-      <div class="row"><h3 data-t="g2.h">Gizli dosyalar yapay zekâya gösterilmez</h3><p data-t="g2.p">.env, özel anahtar, parola ve kabuk geçmişi gibi dosyalar modele okutulmaz. Uygulamanın kendi ayar klasörü de bu korumaya dahildir.</p></div>
-      <div class="row"><h3 data-t="g3.h">Tehlikeli komutlar engellenir</h3><p data-t="g3.p">Sistemi veya dosyalarınızı toplu silebilecek komutlar çalıştırılmadan önce durdurulur. Zararsız komutlar etkilenmez.</p></div>
-      <div class="row"><h3 data-t="g4.h">Web erişimi kapalı başlar</h3><p data-t="g4.p">İnternete çıkan her araç, siz açmadan çalışmaz. Yerel modelde mesajlarınız ağa hiç gönderilmez.</p></div>
-      <div class="row"><h3 data-t="g5.h">Anahtarlar cihazınızda</h3><p data-t="g5.p">Gemini, OpenAI veya Anthropic API anahtarlarınız yalnızca bilgisayarınızda saklanır; biz görmeyiz.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="surumler" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="rel.h">Sürüm geçmişi</h2><p data-t="rel.lead">Güncellemeler 1.x boyunca lisansa dahildir. Uygulama açılışta yeni sürümü kontrol eder.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="r0.h">1.0.10 – 1.0.14</h3><p data-t="r0.p">Yeni V logosu uygulamada, simgede ve sitede. Sohbet ve kod isteklerinde cevap doğrudan modelden gelir; bilgisayar araçları sonucu görerek devam eder. Kalıcı hafıza eklendi. Dosya değişiklikleri kaydedilir ve geri alınabilir. Sistem yönergesi sadeleştirildi, kısa mesajlar daha az token harcar.</p></div>
-      <div class="row"><h3 data-t="r1.h">1.0.9</h3><p data-t="r1.p">Durdur düğmesi model çağrısını anında keser. Yerel modellerde bağlam penceresi isteğe göre ayarlanır, böylece talimatlar kırpılmaz. Gemini için güncel model seçimi ve hız sınırında otomatik yeniden deneme eklendi. Komut ve gizli dosya filtreleri sıkılaştırıldı, hata mesajları anlaşılır hale getirildi, sohbet araması hızlandı.</p></div>
-      <div class="row"><h3 data-t="r2.h">1.0.4 – 1.0.8</h3><p data-t="r2.p">Yeni arayüz ve beyaz tema, düşünme adımlarını gösteren alan, harcanan token sayaçları, yerleşik tarayıcı aracı, genişletilmiş sistem yönergeleri, sohbet değiştirirken işin kesilmesi hatasının düzeltilmesi.</p></div>
-      <div class="row"><h3 data-t="r3.h">1.0.3</h3><p data-t="r3.p">Bulut API ile de VoyagerOne olarak konuşur; karşılaştırma sorularında uygulamayı anlatır. </p></div>
-    </div>
-  </div>
-</section>
-
-<section id="indir" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2><span data-t="dl.h">Son sürüm</span> <span data-version>1.0.14</span></h2></div>
+<section class="s warm dl-s" id="indir">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="plans-wrap">
+    <h2 data-t="dl.h">İndir</h2>
+    <p class="sub">VoyagerOne <span data-version>1.0.14</span></p>
     <div class="dl-grid">
-      <a class="dl" data-dl="mac" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-macOS.dmg" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.3 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.2 1.2-2.4 1.2-2.5 0 0-2.4-.9-2.4-3.6zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
-        <b>macOS</b><span class="dl-file" data-t="dl.mac">.dmg · Apple Silicon</span></a>
-      <a class="dl" data-dl="windows" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-Windows.zip" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.8 10.2 4.8V11H3zM11.4 4.6 21 3.3V11h-9.6zM3 12.2h7.2v6.2L3 17.4zM11.4 12.2H21v7.7l-9.6-1.3z"/></svg>
-        <b>Windows</b><span class="dl-file" data-t="dl.win">.zip · 64 bit</span></a>
-      <a class="dl" data-dl="linux" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-Linux.tar.gz" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c2.4 0 3.6 1.9 3.6 4.4 0 1.7.6 2.6 1.6 4.1 1.2 1.8 2.4 3.4 2.4 5.3 0 2.3-1.7 3.9-3.5 3.6-1-.2-1.4-.9-2.1-.9h-4c-.7 0-1.1.7-2.1.9-1.8.3-3.5-1.3-3.5-3.6 0-1.9 1.2-3.5 2.4-5.3 1-1.5 1.6-2.4 1.6-4.1 0-2.5 1.2-4.4 3.6-4.4z"/></svg>
-        <b>Linux</b><span class="dl-file" data-t="dl.lin">.tar.gz · 64 bit</span></a>
+      <a class="dl" data-dl="mac" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-macOS.dmg" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.3 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.2 1.2-2.4 1.2-2.5 0 0-2.4-.9-2.4-3.6zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg><b>macOS</b><span class="dl-file" data-t="dl.mac">.dmg · Apple Silicon</span></a>
+      <a class="dl" data-dl="windows" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-Windows.zip" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.8 10.2 4.8V11H3zM11.4 4.6 21 3.3V11h-9.6zM3 12.2h7.2v6.2L3 17.4zM11.4 12.2H21v7.7l-9.6-1.3z"/></svg><b>Windows</b><span class="dl-file" data-t="dl.win">.zip · 64 bit</span></a>
+      <a class="dl" data-dl="linux" href="https://waesna.github.io/downloads/VoyagerOne-1.0.14-Linux.tar.gz" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c2.4 0 3.6 1.9 3.6 4.4 0 1.7.6 2.6 1.6 4.1 1.2 1.8 2.4 3.4 2.4 5.3 0 2.3-1.7 3.9-3.5 3.6-1-.2-1.4-.9-2.1-.9h-4c-.7 0-1.1.7-2.1.9-1.8.3-3.5-1.3-3.5-3.6 0-1.9 1.2-3.5 2.4-5.3 1-1.5 1.6-2.4 1.6-4.1 0-2.5 1.2-4.4 3.6-4.4z"/></svg><b>Linux</b><span class="dl-file" data-t="dl.lin">.tar.gz · 64 bit</span></a>
     </div>
   </div>
+  <footer>
+    <span>© <span id="year">2026</span> Wasna · Eray Mert Özüduru</span>
+    <span><a href="privacy.html" data-t="ft.privacy">Gizlilik</a><a href="terms.html" data-t="ft.terms">Koşullar</a><a href="satis.html" id="salesLink" data-t="ft.sales" hidden>Satış Koşulları</a><button type="button" data-consent-open data-t="ft.cookies">Çerez ayarları</button><a id="mail" href="mailto:voyageroneai@gmail.com">voyageroneai@gmail.com</a></span>
+  </footer>
 </section>
-
-<section id="sss" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="faq.h">Sık sorulan sorular</h2></div>
-    <div class="faq">
-      <details><summary data-t="q1">Verilerim nereye gönderiliyor?</summary><p data-t="a1">Sohbetler, projeler ve oluşturduğunuz dosyalar yalnızca bilgisayarınızda saklanır. Yerel model (Ollama) kullanırsanız mesajlarınız cihazdan çıkmaz. Bulut sağlayıcı seçerseniz mesajlar yanıt üretilmesi için o sağlayıcıya gönderilir; uygulama bunu açıkça belirtir.</p></details>
-      <details><summary data-t="q2">Lisans anahtarını nereden alırım?</summary><p data-t="a2">Ödeme tamamlandığında anahtar ödeme sayfasında gösterilir ve e-postanıza gönderilir. VoyagerOne'da Ayarlar → Lisans bölümüne satın alma e-postanızı ve anahtarı girip Etkinleştir düğmesine basın.</p></details>
-      <details><summary data-t="q3">Lisans kaç cihazda kullanılabilir?</summary><p data-t="a3">Pro lisansı tek kullanıcı içindir. İlk etkinleştirme için internet bağlantısı gerekir, sonrasında uygulama çevrimdışı çalışır. Team ve Company planlarında koltuk sayısı kadar kullanıcı tanımlanır.</p></details>
-      <details><summary data-t="q4">Uygulama internet olmadan çalışır mı?</summary><p data-t="a4">Evet. Ollama ile yerel model kullanıldığında sohbet, belge üretimi ve sesle yazdırma çevrimdışı çalışır. İnternet yalnızca ilk kurulumda, bulut modeli kullanıldığında ve web araması açıkken gerekir.</p></details>
-      <details><summary data-t="q5">macOS'ta “bilinmeyen geliştirici” uyarısı alıyorum.</summary><p data-t="a5">Uygulama henüz Apple tarafından imzalanmamıştır. Sistem Ayarları → Gizlilik ve Güvenlik bölümünde “Yine de Aç” düğmesine basmanız yeterlidir. Bu işlem bir kez yapılır.</p></details>
-      <details><summary data-t="q6">Yapay zekâ yanıtları doğru mudur?</summary><p data-t="a6">Yanıtlar otomatik üretilir ve hatalı olabilir. Önemli kararlardan önce kontrol edin. Komut çalıştırma ve dosya değiştirme gibi işlemlerde her seferinde onayınız istenir.</p></details>
-      <details><summary data-t="q7">Güncellemeler ücretli mi?</summary><p data-t="a7">Hayır. Lisans süresizdir ve 1.x sürüm güncellemeleri ücretsizdir. Uygulama açılışta yeni sürümü kontrol eder.</p></details>
-      <details><summary data-t="q8">İade ve cayma koşulları nelerdir?</summary><p data-t="a8">Satın almadan önce uygulamayı 7 gün boyunca ücretsiz ve tam sürüm deneyebilirsiniz. Dijital ürünlerde, lisans anahtarı teslim edildikten sonra yasal cayma hakkı kullanılamaz; anahtar teslim edilmeden yapılan iptallerde ödenen tutar tam iade edilir. Lisansın kullanımını engelleyen bir ayıp varsa düzeltme sunulur, çözülemezse bedel iade edilir. Ayrıntılar Satış Koşulları sayfasındadır.</p></details>
-      <details><summary data-t="q9">Ollama nedir, kurmam şart mı?</summary><p data-t="a9">Ollama, yapay zekâ modellerini bilgisayarınızda çalıştıran ücretsiz bir programdır. Yerel ve çevrimdışı kullanım için gereklidir. Yalnızca bulut modeli kullanacaksanız kurmanız gerekmez.</p></details>
-      <details><summary data-t="q10">Bulut modellerin ücretini kime öderim?</summary><p data-t="a10">Kendi sağlayıcınıza (Google, OpenAI, Anthropic). VoyagerOne bu kullanımdan komisyon almaz; yalnızca uygulama lisansı için ödeme yaparsınız.</p></details>
-      <details><summary data-t="q11">Her platformda hangi sürüm güncel?</summary><p data-t="a11">macOS, Windows ve Linux paketlerinin üçü de 1.0.14 sürümündedir.</p></details>
-      <details><summary data-t="q12">Hangi dosya türlerini üretebilir?</summary><p data-t="a12">Word (.docx), Excel (.xlsx), PowerPoint (.pptx), PDF, SVG ve 3D model dosyaları. Ayrıca metin, kod ve veri dosyalarını okuyup düzenleyebilir.</p></details>
-      <details><summary data-t="q13">Bir hata bulursam ne yapmalıyım?</summary><p data-t="a13">Ne yaptığınızı ve gördüğünüz hata iletisini e-posta ile gönderin. Sürüm numarası Ayarlar bölümünde yazar. Hatalar sonraki güncellemede düzeltilir.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="iletisim" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="ct.h">İletişim</h2><p data-t="ct.p">Lisans, fatura ve teknik destek için e-posta gönderebilirsiniz.</p></div>
-    <a class="mail" id="mailLink" href="#"></a>
-    <p class="lead" style="margin-top:28px;color:var(--gray)" data-t="ct.dev">VoyagerOne, WAESNA tarafından geliştirilmektedir. Geliştirici: Eray Mert Özüduru.</p>
-  </div>
-</section>
-
-<footer class="foot">
-  <div class="wrap foot-info">
-    <div><h3 data-t="ft.c.h">İletişim</h3><p data-t="ft.c.p">E-posta: voyageroneai@gmail.com. Lisans, fatura ve teknik destek için bu adrese yazabilirsiniz.</p></div>
-    <div><h3 data-t="ft.l.h">Lisans</h3><p data-t="ft.l.p">Tek seferlik ödeme, süresiz kullanım. Pro: 1 kullanıcı, Team: 5, Company: 60 kullanıcı. 1.x güncellemeleri ücretsizdir.</p></div>
-    <div><h3 data-t="ft.r.h">Deneme ve iade</h3><p data-t="ft.r.p">7 gün ücretsiz tam sürüm deneme. Anahtar teslim edilmeden iptalde tam iade; teslimden sonra dijital üründe cayma hakkı kullanılamaz.</p></div>
-  </div>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> WAESNA</span>
-    <span><a href="privacy.html" data-t="ft.privacy">Gizlilik ve KVKK</a> · <a href="terms.html" data-t="ft.terms">Kullanım Koşulları</a> · <a href="satis.html" data-t="ft.sales">Satış Koşulları</a> · <a id="mailFoot" href="#"></a></span>
-  </div>
-  <svg class="foot-mark" viewBox="0 0 100 55.2" aria-hidden="true"><path stroke-width="14" d="M7.6 7.4L43.2 48.1M41.3 7.2L76.4 48.1"/><path stroke-width="13.8" d="M88.5 14L93.1 7.2"/></svg>
-</footer>
-
+</main>
 <dialog class="rq" id="rq" aria-labelledby="rqH">
   <form id="rqForm" novalidate>
     <h3 id="rqH" data-t="rq.h">VoyagerOne lisans talebi</h3>
@@ -307,134 +165,8 @@
     <div class="acts"><button type="button" class="btn line" id="rqClose" data-t="rq.cancel">Vazgeç</button><button type="submit" class="btn solid" id="rqSend" data-t="rq.send">Talebi gönder</button></div>
   </form>
 </dialog>
-
-<a class="sticky" id="sticky" href="#indir" data-t="cta.sticky">Ücretsiz deneyin</a>
-
 <script src="config.js"></script>
-<script src="i18n.js"></script>
-<script>
-/* dil: tarayıcı diline göre, düğmeyle değiştirilebilir */
-applyLang(siteLang());
-document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => {
-  try { localStorage.setItem("waesna_lang", b.dataset.lang); } catch (e) {}
-  applyLang(b.dataset.lang);
-}));
-
-/* satın alma: ödeme linki → ödeme sayfası; yoksa talep formu; o da yoksa e-posta */
-const REQ = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(CONFIG.requestUrl || "") ? CONFIG.requestUrl : "";
-function wireBuy() {
-  let anyLink = false;
-  document.querySelectorAll("[data-buy]").forEach(btn => {
-    const url = (CONFIG.buy[btn.dataset.buy] || "").trim(), ok = /^https:\/\//i.test(url);
-    anyLink ||= ok;
-    btn.querySelector("span").textContent = T(ok ? "buy" : REQ ? "buy.req" : "buy.info");
-    btn.onclick = () => ok ? window.open(url, "_blank", "noopener,noreferrer")
-      : REQ ? openReq(btn.dataset.buy)
-      : (location.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("VoyagerOne " + btn.dataset.buy));
-  });
-  document.querySelector('[data-t="price.lead"]').textContent = T(!anyLink && REQ ? "price.lead.req" : "price.lead");
-  const c = document.getElementById("rqConsent");
-  c.textContent = T("rq.consent") + " ";
-  const a = document.createElement("a"); a.href = "privacy.html" + (document.documentElement.lang === "tr" ? "" : "#en");
-  a.target = "_blank"; a.rel = "noopener"; a.textContent = T("rq.privacy"); c.appendChild(a);
-  const tm = document.getElementById("rqTerms");
-  tm.textContent = T("rq.terms") + " ";
-  const b = document.createElement("a"); b.href = "satis.html" + (document.documentElement.lang === "tr" ? "#tr" : "#en");
-  b.target = "_blank"; b.rel = "noopener"; b.textContent = T("rq.terms.link"); tm.appendChild(b);
-}
-
-/* talep formu */
-const rq = document.getElementById("rq"), rqForm = document.getElementById("rqForm"), rqNote = document.getElementById("rqNote");
-const SEATS = { pro: 1, team: 5, company: 60 };
-function openReq(plan) {
-  rqForm.hidden = false; rqNote.textContent = ""; rqNote.className = "note";
-  rqForm.plan.value = plan; rqForm.seats.value = SEATS[plan] || 1;
-  document.getElementById("rqSend").disabled = false;
-  rq.showModal(); rqForm.name.focus();
-}
-rqForm.plan.addEventListener("change", () => { rqForm.seats.value = SEATS[rqForm.plan.value] || 1; });
-document.getElementById("rqClose").onclick = () => rq.close();
-rq.addEventListener("click", e => { if (e.target === rq) rq.close(); });
-rqForm.addEventListener("submit", async e => {
-  e.preventDefault();
-  const f = rqForm, send = document.getElementById("rqSend"), say = (k, cls) => { rqNote.textContent = k; rqNote.className = "note " + (cls || ""); };
-  if (!f.name.value.trim()) { f.name.focus(); return say(T("rq.need.name"), "err"); }
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())) { f.email.focus(); return say(T("rq.bad.email"), "err"); }
-  if (!f.consent.checked) { f.consent.focus(); return say(T("rq.need.consent"), "err"); }
-  if (!f.consent2.checked) { f.consent2.focus(); return say(T("rq.need.terms"), "err"); }
-  send.disabled = true; say(T("rq.sending"));
-  try {
-    const r = await fetch(REQ, { method: "POST", body: JSON.stringify({
-      action: "request", name: f.name.value, email: f.email.value, plan: f.plan.value,
-      seats: f.seats.value, note: f.note.value, terms: true, website: f.website.value, lang: document.documentElement.lang }) });
-    const j = await r.json();
-    if (j.ok) { say(T("rq.ok").replace("{id}", j.id || ""), "ok"); f.reset(); send.textContent = T("rq.done"); send.onclick = () => rq.close(); return; }
-    say(T(j.error === "email" ? "rq.bad.email" : j.error === "wait" ? "rq.wait" : "rq.err").replace("{email}", CONFIG.email), "err");
-  } catch (err) { say(T("rq.err").replace("{email}", CONFIG.email), "err"); }
-  send.disabled = false;
-});
-
-/* ziyaret sayısı: çerez yok, kişi yok — yalnızca günlük toplam ve genel kaynak */
-if (REQ) try {
-  if (!sessionStorage.getItem("wa_v")) {
-    sessionStorage.setItem("wa_v", "1");
-    const q = new URLSearchParams(location.search), ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "";
-    const src = q.get("utm_source") || q.get("ref") || (ref && ref !== location.hostname ? ref : "");
-    navigator.sendBeacon(REQ, JSON.stringify({ action: "visit", src: src.slice(0, 60) }));
-  }
-} catch (e) {}
-
-/* indirmeler + ziyaretçinin işletim sistemi */
-function detectOS() {
-  const p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent;
-  return /mac/i.test(p) ? "mac" : /win/i.test(p) ? "windows" : /linux|x11/i.test(p) && !/android/i.test(navigator.userAgent) ? "linux" : "";
-}
-function wireDownloads() {
-  const os = detectOS(), grid = document.querySelector(".dl-grid");
-  document.querySelectorAll("[data-dl]").forEach(a => {
-    const url = (CONFIG.downloads[a.dataset.dl] || "").trim();
-    a.querySelector(".yours")?.remove();
-    if (/^https:\/\//i.test(url)) { a.href = url; a.removeAttribute("aria-disabled"); }
-    else { a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); a.querySelector(".dl-file").textContent = T("dl.soon"); }
-    if (a.dataset.dl === os) {
-      a.classList.add("mine"); grid.prepend(a);
-      const tag = document.createElement("span"); tag.className = "yours"; tag.textContent = T("dl.yours"); a.appendChild(tag);
-    }
-  });
-  document.querySelector("[data-version]").textContent = CONFIG.version;
-}
-function wireLegal() {
-  const en = document.documentElement.lang !== "tr";
-  document.querySelectorAll('a[href^="privacy.html"],a[href^="terms.html"]').forEach(a => a.href = a.getAttribute("href").split("#")[0] + (en ? "#en" : ""));
-}
-function refresh() { wireBuy(); wireDownloads(); wireLegal(); }
-document.addEventListener("langchange", refresh); refresh();
-
-const mail = "mailto:" + CONFIG.email;
-mailLink.href = mail; mailFoot.href = mail; mailFoot.textContent = CONFIG.email;
-year.textContent = new Date().getFullYear();
-
-/* nav çizgisi, mobil alt düğme (hero geçildikten sonra, indirme bölümünde gizlenir) */
-const nav = document.getElementById("nav"), sticky = document.getElementById("sticky");
-addEventListener("scroll", () => {
-  nav.classList.toggle("on", scrollY > 8);
-  const dl = document.getElementById("indir").getBoundingClientRect();
-  sticky.classList.toggle("show", scrollY > innerHeight * .8 && !(dl.top < innerHeight && dl.bottom > 0));
-}, { passive: true });
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .35 });
-document.querySelectorAll(".io").forEach(el => io.observe(el));
-document.addEventListener("langchange", () => { const c = document.getElementById("chart"); c.setAttribute("aria-label", T(c.dataset.aria)); document.querySelectorAll("[data-alt]").forEach(e => { e.alt = T(e.dataset.alt); }); });
-
-/* demo: sohbet oynar; ağ anahtarı çevrilince aynı iş ağ olmadan sürer */
-const win = document.getElementById("win"), netSw = document.getElementById("netSw"), netState = document.getElementById("netState");
-let touched = false, autoOff;
-function play() { win.classList.remove("play"); void win.offsetWidth; win.classList.add("play"); }
-function setNet(on) {
-  win.dataset.net = on ? "on" : "off"; netSw.setAttribute("aria-checked", String(on));
-  netState.dataset.t = on ? "demo.net.on" : "demo.net.off"; netState.textContent = T(netState.dataset.t);
-}
-netSw.addEventListener("click", () => { touched = true; clearTimeout(autoOff); setNet(win.dataset.net === "off"); play(); });
-document.fonts.ready.then(() => { play(); autoOff = setTimeout(() => { if (!touched) setNet(false); }, 5600); });
-</script>
+<script src="consent.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

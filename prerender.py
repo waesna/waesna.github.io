@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sayfa metinlerini HTML'e yazar (JavaScript çalıştırmayan arama motorları ve araçlar için).
-i18n.js (voyagerone.html) ve index.html içindeki H sözlüğü Türkçe kaynak olarak kullanılır;
+site.js içindeki H sözlüğü Türkçe kaynak olarak kullanılır;
 tarayıcıda applyLang yine ziyaretçinin diline çevirir.   Kullanım:  python3 prerender.py
 """
 import html, json, re
@@ -43,24 +43,15 @@ def fill(page: str, d: dict) -> str:
 
 
 def main():
+    tr = dict_from((HERE / "site.js").read_text(encoding="utf-8"), r'const H = \{\s*"tr":\s*\{')
     cfg = (HERE / "config.js").read_text(encoding="utf-8")
-    dl = dict(re.findall(r'(mac|windows|linux):\s*"(https://[^"]+)"', cfg))
-
-    i18n = (HERE / "i18n.js").read_text(encoding="utf-8")
-    tr = dict_from(i18n, r"tr:\s*\{")
-    v = HERE / "voyagerone.html"
-    t = fill(v.read_text(encoding="utf-8"), tr)
-    t = re.sub(r'alt="" data-alt="([^"]+)"', lambda m: 'alt="%s" data-alt="%s"' % (html.escape(tr.get(m.group(1), ""), quote=True), m.group(1)), t)
-    t = re.sub(r'alt="[^"]*" data-alt="([^"]+)"', lambda m: 'alt="%s" data-alt="%s"' % (html.escape(tr.get(m.group(1), ""), quote=True), m.group(1)), t)
-    for os_, url in dl.items():
-        t = re.sub(r'(<a class="dl" data-dl="%s")(?: href="[^"]*")?' % os_, r'\1 href="%s"' % url, t)
-    v.write_text(t, encoding="utf-8")
-
-    idx = HERE / "index.html"
-    src = idx.read_text(encoding="utf-8")
-    tr_h = dict_from(src, r"const H = \{\s*tr:\s*\{")
-    idx.write_text(fill(src, tr_h), encoding="utf-8")
-    print("metinler HTML'e yazıldı: voyagerone.html, index.html")
+    for name in ("index.html", "voyagerone.html"):
+        page = HERE / name
+        t = fill(page.read_text(encoding="utf-8"), tr)
+        for os_, url in re.findall(r'(mac|windows|linux):\s*"(https://[^"]+)"', cfg):
+            t = re.sub(r'(<a class="dl" data-dl="%s")(?: href="[^"]*")?' % os_, r'\1 href="%s"' % url, t)
+        page.write_text(t, encoding="utf-8")
+    print("metinler HTML'e yazıldı: index.html, voyagerone.html")
 
 
 if __name__ == "__main__":

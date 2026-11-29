@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WAESNA – Masaüstü yazılım</title>
-<meta name="description" content="WAESNA, internet bağlantısı ve abonelik gerektirmeyen masaüstü yazılımlar geliştiren bağımsız bir yazılım stüdyosudur. Ürünümüz: VoyagerOne.">
-<meta name="theme-color" content="#FFFFFF">
+<title>Wasna – Teknoloji size ait</title>
+<meta name="description" content="WAESNA, verinizi kendi cihazınızda tutan ve abonelik istemeyen yazılımlar geliştirir. Ürünümüz VoyagerOne: yerel yapay zekâ asistanı.">
+<meta name="theme-color" content="#EFE8DD">
 <link rel="canonical" href="https://waesna.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="WAESNA – Desktop software">
-<meta property="og:description" content="Desktop software that works offline, with one-time licensing. Product: VoyagerOne.">
+<meta property="og:title" content="Wasna – Technology is yours">
+<meta property="og:description" content="Software that keeps your data on your own device, with one-time licensing. Product: VoyagerOne.">
 <meta property="og:url" content="https://waesna.github.io/">
 <meta property="og:image" content="https://waesna.github.io/assets/og.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -18,328 +18,96 @@
 {"@context":"https://schema.org","@type":"Organization","name":"WAESNA","url":"https://waesna.github.io/",
  "description":"Independent software studio building desktop applications with one-time licensing."}
 </script>
-<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/site.css">
-<style>
-.prods{border-bottom:2px solid var(--ink)}
-.prod{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center;margin:0 calc(var(--pad) * -1);padding:clamp(28px,4vw,60px) var(--pad);border-top:2px solid var(--ink);transition:background .25s,color .25s}
-.prod:hover{background:var(--ink);color:var(--paper)}
-.prod h3{grid-column:1/8;display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);font:800 clamp(52px,10.4vw,172px)/.9 var(--display);font-stretch:75%;letter-spacing:-.022em}
-.tile{flex:none;display:grid;place-items:center;width:.78em;height:.78em;border-radius:.16em;background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);transition:background .25s,color .25s,border-color .25s}
-.tile svg{width:62%;height:62%}
-.prod:hover .tile{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-.meta{grid-column:8/13;display:grid;gap:16px}
-.meta .tag{font-weight:600}
-.meta .desc{color:var(--gray);max-width:38ch;transition:color .25s}
-.prod:hover .desc{color:#bdbdbd}
-.meta .foot-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:14px;border-top:1px solid currentColor}
-.meta .pr{font:800 34px/1 var(--display);font-stretch:75%}.meta .pr small{font:400 14px var(--body);margin-left:8px;opacity:.7}
-.meta .go{font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
-@media (max-width:860px){.prod h3,.meta{grid-column:1/-1}}
-.ul{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;font-weight:600}
-.nums .row h3{font:800 clamp(44px,6vw,88px)/.95 var(--display);font-stretch:75%;letter-spacing:-.022em}
-</style>
+<link rel="preload" href="assets/fonts/Waesna-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/home.css">
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<a class="skip" href="#urunler" data-t="skip">İçeriğe geç</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <symbol id="vm" viewBox="0 0 100 100"><path d="M0 9.3L30.72 9.3L66.82 66.37L52.8 90.69Z" fill="currentColor"/><path d="M60.54 9.97L100 9.97L81.84 41.36Z" fill="currentColor"/></symbol>
+  <symbol id="vm" viewBox="0 0 100 100"><path d="M0 9.3L30.72 9.3L66.82 66.37L52.8 90.69Z"/><path d="M60.54 9.97L100 9.97L81.84 41.36Z"/></symbol>
+  <symbol id="ck" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8"/><path d="M4.4 8.2l2.4 2.4 4.8-5" fill="none" stroke="#fff" stroke-width="1.7"/></symbol>
 </defs></svg>
 
-<nav class="nav" id="nav"><div class="wrap">
-  <a class="logo" href="#top"><img src="assets/waesna-mark.png" alt="" width="704" height="389">WAESNA</a>
-  <div class="nav-links">
-    <a href="#urunler" data-t="h.nav.products">Ürünler</a>
-    <a href="#yenilikler" data-t="h.nav.news">Yenilikler</a>
-    <a href="#hakkinda" data-t="h.nav.about">Hakkımızda</a>
-    <a href="#destek" data-t="h.nav.support">Destek</a>
-    <a href="#iletisim" data-t="h.nav.contact">İletişim</a>
-  </div>
-  <div class="lang" role="group" aria-label="Language"><button data-lang="tr">TR</button><button data-lang="en">EN</button></div>
-  <a class="btn solid" href="#urunler" data-t="h.cta.products">Ürünlerimiz</a>
-</div></nav>
-
-<header class="hero" id="top">
-  <svg class="ghost" viewBox="0 0 100 55.2" aria-hidden="true"><path pathLength="1" stroke-width="14" d="M7.6 7.4L43.2 48.1"/><path pathLength="1" stroke-width="14" d="M41.3 7.2L76.4 48.1"/><path pathLength="1" stroke-width="13.8" d="M88.5 14L93.1 7.2"/></svg>
-  <div class="wrap">
-    <h1 class="d" data-th="h.hero.title">Masaüstü<br>yazılımlar<br>geliştiriyoruz.</h1>
-    <div class="hero-row">
-      <div>
-        <p class="lead" data-t="h.hero.lead">WAESNA, internet bağlantısı ve abonelik gerektirmeyen masaüstü uygulamalar geliştiren bağımsız bir yazılım stüdyosudur. Ürünlerimiz Windows, macOS ve Linux üzerinde çalışır ve verilerinizi kendi bilgisayarınızda tutar.</p>
-        <div class="cta"><a class="btn solid" href="#urunler" data-t="h.cta.products">Ürünlerimiz</a><a class="btn line" href="#iletisim" data-t="h.cta.contact">İletişim</a></div>
-      </div>
-      <ul class="facts"><li data-t="h.trust.1">Tek seferlik lisans</li><li data-t="h.trust.2">Çevrimdışı çalışır</li><li data-t="h.trust.3">Windows, macOS, Linux</li></ul>
-    </div>
-  </div>
+<a class="skip" href="#gizlilik" data-t="skip">İçeriğe geç</a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><img src="assets/waesna-mark.png" alt="" width="704" height="466">Wasna</a>
+  <nav>
+    <a href="voyagerone.html">VoyagerOne</a>
+    <a href="voyagerone.html#planlar" data-t="nav.plans">Planlar</a>
+    <a href="voyagerone.html#indir" data-t="nav.download">İndir</a>
+    <span class="lang" role="group" aria-label="Language"><button data-lang="tr">TR</button><button data-lang="en">EN</button></span>
+  </nav>
 </header>
 
-<section id="urunler">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.prod.h">Ürünlerimiz</h2></div>
-    <div class="prods">
-      <a class="prod" href="voyagerone.html">
-        <h3><span class="tile"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#vm"/></svg></span>VoyagerOne</h3>
-        <div class="meta">
-          <p class="tag" data-t="h.v1.tag">Masaüstü yapay zekâ uygulaması</p>
-          <p class="desc" data-t="h.v1.desc">Yerel veya bulut modellerle çalışır; Word, Excel, PowerPoint ve PDF dosyası hazırlar, dosya ve kod işlemleri yapar.</p>
-          <div class="foot-row"><span class="pr">$149<small data-t="h.once"> tek seferlik</small></span><span class="go" data-t="h.explore">İncele</span></div>
-        </div>
-      </a>
+<main>
+<section class="s hero" id="top">
+  <div class="banner">
+    <img class="photo" src="assets/hero.webp" alt="" width="1200" height="800" fetchpriority="high">
+    <div class="wedge" aria-hidden="true"></div>
+    <div class="copy">
+    <p class="brand"><img src="assets/waesna-mark.png" alt="" width="704" height="466">Wasna</p>
+    <h1 data-th="hero.h">Teknoloji<br>Size Ait.</h1>
+  </div>
+  </div>
+  <a class="down" href="#gizlilik" data-aria="scroll" aria-label="Aşağı kaydır"></a>
+</section>
+
+<section class="s warm" id="gizlilik">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="priv.h">Gizliliğinizden<br>ödün vermeyin<em>.</em></h2><p class="dash" data-t="priv.p">Yazılım Ürünlerimizde Veri Bizzat Sizin Cihazınızda Depolanır</p></div>
+    <svg class="art a-lock" viewBox="0 0 200 200" aria-hidden="true">
+      <path class="shield" d="M100 12L170 38V96C170 142 141 172 100 190C59 172 30 142 30 96V38Z"/>
+      <path class="shackle" d="M76 96V78a24 24 0 0 1 48 0v18"/>
+      <rect class="fill" x="64" y="92" width="72" height="56" rx="9"/>
+      <path d="M100 113a7 7 0 0 0-3.5 13v9h7v-9a7 7 0 0 0-3.5-13Z" fill="#fff"/>
+    </svg>
+  </div>
+</section>
+
+<section class="s warm" id="cevrimdisi">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="off.h">Bağlantıya<br>bağlı kalmayın.</h2><p class="dash" data-t="off.p">İnternet olmasa da çalışın.</p></div>
+    <svg class="art a-wifi" viewBox="0 0 200 200" aria-hidden="true">
+      <path class="w3" d="M20 76C66 36 134 36 180 76"/><path class="w2" d="M46 106c31-27 77-27 108 0"/><path class="w1" d="M73 135c16-13 38-13 54 0"/>
+      <circle class="fill" cx="100" cy="164" r="13"/>
+      <path class="cut-bg" d="M170 35L40 172"/><path class="cut" d="M170 35L40 172"/>
+    </svg>
+  </div>
+</section>
+
+<section class="s warm" id="abonelik">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy"><h2 data-th="sub.h">Aboneliğe<br>Mahkûm Değilsiniz.</h2><p class="dash" data-t="sub.p">Ürünler Alındığı Andan İtibaren Sizin.</p></div>
+    <svg class="art a-cal" viewBox="0 0 200 200" aria-hidden="true">
+      <path class="line" d="M116 164H38a12 12 0 0 1-12-12V54a12 12 0 0 1 12-12h110a12 12 0 0 1 12 12v50M26 76h134M58 26v28M128 26v28"/>
+      <g class="fill days"><rect x="46" y="92" width="18" height="15" rx="3"/><rect x="76" y="92" width="18" height="15" rx="3"/><rect x="106" y="92" width="18" height="15" rx="3"/><rect x="136" y="92" width="10" height="15" rx="3"/><rect x="46" y="116" width="18" height="15" rx="3"/><rect x="76" y="116" width="18" height="15" rx="3"/><rect x="46" y="140" width="18" height="11" rx="3"/><rect x="76" y="140" width="18" height="11" rx="3"/></g>
+      <g class="ban"><circle cx="150" cy="148" r="36"/><path d="M125 123l50 50"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="s cool last" id="voyagerone">
+  <div class="waves" aria-hidden="true"><i></i><i></i></div>
+  <div class="in-wrap">
+    <div class="copy">
+      <h2 class="big">VoyagerOne</h2>
+      <p data-th="v1.p">Yerel yapay zeka kodlama asistanınız.<br>Tam kontrol, maksimum gizlilik.</p>
+      <a class="btn solid" href="voyagerone.html"><span data-t="v1.more">Daha Fazla Bilgi</span> →</a>
     </div>
+    <div class="art a-icon" aria-hidden="true"><div class="tile"><svg viewBox="0 0 100 100"><use href="#vm"/></svg></div></div>
   </div>
+  <footer>
+    <span>© <span id="year">2026</span> Wasna · Eray Mert Özüduru</span>
+    <span><a href="privacy.html" data-t="ft.privacy">Gizlilik</a><a href="terms.html" data-t="ft.terms">Koşullar</a><a href="satis.html" id="salesLink" data-t="ft.sales" hidden>Satış Koşulları</a><button type="button" data-consent-open data-t="ft.cookies">Çerez ayarları</button><a id="mail" href="mailto:voyageroneai@gmail.com">voyageroneai@gmail.com</a></span>
+  </footer>
 </section>
 
-<section id="rakamlar" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.num.h">Rakamlarla VoyagerOne</h2><p data-t="h.num.lead">Uygulamanın kapsamını özetleyen temel bilgiler.</p></div>
-    <div class="rows nums">
-      <div class="row"><h3 data-t="h.n1.h">72</h3><p data-t="h.n1.p">Planlama, mühendislik ve kalite için ayrı çalışan yapay zekâ ajanı.</p></div>
-      <div class="row"><h3 data-t="h.n2.h">3</h3><p data-t="h.n2.p">Platform: macOS, Windows ve Linux.</p></div>
-      <div class="row"><h3 data-t="h.n3.h">7 gün</h3><p data-t="h.n3.p">Ücretsiz ve tam sürüm deneme. Kart bilgisi istenmez.</p></div>
-      <div class="row"><h3 data-t="h.n4.h">0 TL</h3><p data-t="h.n4.p">Aylık ücret. Lisans tek seferlik ve süresizdir.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="yenilikler" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.news.h">Son sürüm</h2><p data-t="h.news.lead">VoyagerOne 1.0.14 macOS, Windows ve Linux için yayında.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="h.nw1.h">Durdur anında etki eder</h3><p data-t="h.nw1.p">Düğmeye bastığınızda model çağrısı da kesilir; yeni mesaj hemen gönderilebilir.</p></div>
-      <div class="row"><h3 data-t="h.nw2.h">Daha güvenli filtreler</h3><p data-t="h.nw2.p">Tehlikeli komutlar ve gizli dosyalar için koruma kapsamı genişletildi.</p></div>
-      <div class="row"><h3 data-t="h.nw3.h">Daha kararlı bulut bağlantısı</h3><p data-t="h.nw3.p">Gemini için güncel model seçimi ve hız sınırında otomatik yeniden deneme eklendi.</p></div>
-    </div>
-    <div class="cta"><a class="btn solid" href="voyagerone.html#indir" data-t="h.nw.dl">macOS için indir</a><a class="btn line" href="voyagerone.html#surumler" data-t="h.nw.all">Tüm sürüm notları</a></div>
-  </div>
-</section>
-
-<section id="ilkeler" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.how.h">Nasıl çalışıyoruz</h2><p data-t="h.how.lead">Ürünlerimizi geliştirirken uyduğumuz dört ilke.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="h.w1.h">Önce kullanıcının verisi</h3><p data-t="h.w1.p">Bir özellik veriyi sunucuya göndermeyi gerektiriyorsa varsayılan olarak kapalı gelir ve açıkça izin istenir.</p></div>
-      <div class="row"><h3 data-t="h.w2.h">Küçük ekip, doğrudan destek</h3><p data-t="h.w2.p">Geliştirici sorularınıza kendisi yanıt verir. Hata bildirimleri sonraki güncellemeye girer.</p></div>
-      <div class="row"><h3 data-t="h.w3.h">Abonelik yok</h3><p data-t="h.w3.p">Bir kez ödersiniz. 1.x içindeki tüm güncellemeler lisansa dahildir; kullanmadığınız ay için ücret çıkmaz.</p></div>
-      <div class="row"><h3 data-t="h.w4.h">Sınırlarını söyleyen yazılım</h3><p data-t="h.w4.p">Uygulamanın ne yapamadığını ve nerede hata yapabileceğini belgelerde açıkça yazarız.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="hakkinda" class="about">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.about.h">Hakkımızda</h2></div>
-    <div class="ov"><p data-t="h.about.p1">WAESNA, masaüstü yazılım geliştiren bağımsız bir yazılım stüdyosudur. İlk ürünümüz VoyagerOne'ı 2026 yılında yayımladık. Geliştirici: Eray Mert Özüduru.</p><p data-t="h.about.p2">Ürünlerimizi abonelik yerine tek seferlik lisansla sunuyoruz. Uygulamalar internet bağlantısı olmadan çalışabilir; dosyalarınız ve sohbetleriniz sunucularımıza gönderilmez.</p></div>
-    <div class="rows" style="margin-top:clamp(48px,6vw,96px)">
-      <div class="row"><h3 data-t="h.a1.h">Veriler cihazınızda</h3><p data-t="h.a1.p">Dosyalar, sohbetler ve projeler yalnızca sizin bilgisayarınızda saklanır.</p></div>
-      <div class="row"><h3 data-t="h.a2.h">Tek seferlik lisans</h3><p data-t="h.a2.p">Aylık veya yıllık abonelik yoktur. 1.x sürüm güncellemeleri lisansa dahildir.</p></div>
-      <div class="row"><h3 data-t="h.a3.h">Çevrimdışı kullanım</h3><p data-t="h.a3.p">Yerel modelle internet bağlantısı olmadan çalışır. Bağlantı yalnızca ilk etkinleştirmede, güncelleme kontrolünde ve bulut modeli kullanıldığında gerekir.</p></div>
-      <div class="row"><h3 data-t="h.a4.h">Üç platform</h3><p data-t="h.a4.p">Windows, macOS ve Linux için sürümler bulunur.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="destek" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.sup.h">Destek</h2><p data-t="h.sup.lead">Kurulum, lisans ve kullanım ile ilgili bilgilere aşağıdan ulaşabilirsiniz.</p></div>
-    <div class="rows">
-      <div class="row"><h3 data-t="h.s1.h">Sık sorulan sorular</h3><p><a class="ul" href="voyagerone.html#sss" data-t="h.s1.p">VoyagerOne SSS sayfası</a></p></div>
-      <div class="row"><h3 data-t="h.s2.h">Kurulum dosyaları</h3><p><a class="ul" href="voyagerone.html#indir" data-t="h.s2.p">Son sürümü indirin</a></p></div>
-      <div class="row"><h3 data-t="h.s3.h">Gizlilik ve KVKK</h3><p><a class="ul" href="privacy.html" data-t="h.s3.p">Gizlilik politikası ve aydınlatma metni</a></p></div>
-      <div class="row"><h3 data-t="h.s4.h">Kullanım koşulları</h3><p><a class="ul" href="terms.html" data-t="h.s4.p">Kullanım koşullarını okuyun</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="iletisim" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2 data-t="h.ct.h">İletişim</h2><p data-t="h.ct.p">Lisans, fatura ve teknik destek için e-posta gönderebilirsiniz.</p></div>
-    <a class="mail" id="mailBig" href="#"></a>
-  </div>
-</section>
-
-<footer class="foot">
-  <div class="wrap foot-info">
-    <div><h3 data-t="h.ft.c.h">İletişim</h3><p data-t="h.ft.c.p">E-posta: voyageroneai@gmail.com. Lisans, fatura ve teknik destek için bu adrese yazabilirsiniz.</p></div>
-    <div><h3 data-t="h.ft.l.h">VoyagerOne lisansı</h3><p data-t="h.ft.l.p">Tek seferlik ödeme, süresiz kullanım. Pro: 1 kullanıcı, Team: 5, Company: 60 kullanıcı. 1.x güncellemeleri ücretsizdir.</p></div>
-    <div><h3 data-t="h.ft.r.h">Deneme ve iade</h3><p data-t="h.ft.r.p">7 gün ücretsiz tam sürüm deneme. Anahtar teslim edilmeden iptalde tam iade; teslimden sonra dijital üründe cayma hakkı kullanılamaz.</p></div>
-  </div>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> WAESNA</span>
-    <span><a href="privacy.html" data-t="h.ft.privacy">Gizlilik</a> · <a href="terms.html" data-t="h.ft.terms">Koşullar</a> · <a href="satis.html" data-t="h.ft.sales"></a> · <a id="mail" href="#"></a></span>
-  </div>
-  <svg class="foot-mark" viewBox="0 0 100 55.2" aria-hidden="true"><path stroke-width="14" d="M7.6 7.4L43.2 48.1M41.3 7.2L76.4 48.1"/><path stroke-width="13.8" d="M88.5 14L93.1 7.2"/></svg>
-</footer>
-
+</main>
 <script src="config.js"></script>
-<script>
-const H = {
-  tr: {
-    "h.nav.products":"Ürünler",
-    "h.nav.about":"Hakkımızda",
-    "h.nav.support":"Destek",
-    "h.nav.contact":"İletişim",
-    "h.cta.products":"Ürünlerimiz",
-    "h.cta.contact":"İletişim",
-    "h.hero.title":"Masaüstü<br>yazılımlar<br>geliştiriyoruz.",
-    "h.hero.lead":"WAESNA, internet bağlantısı ve abonelik gerektirmeyen masaüstü uygulamalar geliştiren bağımsız bir yazılım stüdyosudur. Ürünlerimiz Windows, macOS ve Linux üzerinde çalışır ve verilerinizi kendi bilgisayarınızda tutar.",
-    "h.trust.1":"Tek seferlik lisans",
-    "h.trust.2":"Çevrimdışı çalışır",
-    "h.trust.3":"Windows, macOS, Linux",
-    "h.prod.h":"Ürünlerimiz",
-    "h.v1.tag":"Masaüstü yapay zekâ uygulaması",
-    "h.v1.desc":"Yerel veya bulut modellerle çalışır; Word, Excel, PowerPoint ve PDF dosyası hazırlar, dosya ve kod işlemleri yapar.",
-    "h.once":" tek seferlik",
-    "h.explore":"İncele",
-    "h.about.h":"Hakkımızda",
-    "h.about.p1":"WAESNA, masaüstü yazılım geliştiren bağımsız bir yazılım stüdyosudur. İlk ürünümüz VoyagerOne'ı 2026 yılında yayımladık. Geliştirici: Eray Mert Özüduru.",
-    "h.about.p2":"Ürünlerimizi abonelik yerine tek seferlik lisansla sunuyoruz. Uygulamalar internet bağlantısı olmadan çalışabilir; dosyalarınız ve sohbetleriniz sunucularımıza gönderilmez.",
-    "h.a1.h":"Veriler cihazınızda",
-    "h.a1.p":"Dosyalar, sohbetler ve projeler yalnızca sizin bilgisayarınızda saklanır.",
-    "h.a2.h":"Tek seferlik lisans",
-    "h.a2.p":"Aylık veya yıllık abonelik yoktur. 1.x sürüm güncellemeleri lisansa dahildir.",
-    "h.a3.h":"Çevrimdışı kullanım",
-    "h.a3.p":"Yerel modelle internet bağlantısı olmadan çalışır. Bağlantı yalnızca ilk etkinleştirmede, güncelleme kontrolünde ve bulut modeli kullanıldığında gerekir.",
-    "h.a4.h":"Üç platform",
-    "h.a4.p":"Windows, macOS ve Linux için sürümler bulunur.",
-    "h.sup.h":"Destek",
-    "h.sup.lead":"Kurulum, lisans ve kullanım ile ilgili bilgilere aşağıdan ulaşabilirsiniz.",
-    "h.s1.h":"Sık sorulan sorular",
-    "h.s1.p":"VoyagerOne SSS sayfası",
-    "h.s2.h":"Kurulum dosyaları",
-    "h.s2.p":"Son sürümü indirin",
-    "h.s3.h":"Gizlilik ve KVKK",
-    "h.s3.p":"Gizlilik politikası ve aydınlatma metni",
-    "h.s4.h":"Kullanım koşulları",
-    "h.s4.p":"Kullanım koşullarını okuyun",
-    "h.ct.h":"İletişim",
-    "h.ct.p":"Lisans, fatura ve teknik destek için e-posta gönderebilirsiniz.",
-    "h.ft.c.h":"İletişim","h.ft.c.p":"E-posta: voyageroneai@gmail.com. Lisans, fatura ve teknik destek için bu adrese yazabilirsiniz.","h.ft.l.h":"VoyagerOne lisansı","h.ft.l.p":"Tek seferlik ödeme, süresiz kullanım. Pro: 1 kullanıcı, Team: 5, Company: 60 kullanıcı. 1.x güncellemeleri ücretsizdir.","h.ft.r.h":"Deneme ve iade","h.ft.r.p":"7 gün ücretsiz tam sürüm deneme. Anahtar teslim edilmeden iptalde tam iade; teslimden sonra dijital üründe cayma hakkı kullanılamaz.",
-    "h.nav.news":"Yenilikler",
-    "h.num.h":"Rakamlarla VoyagerOne",
-    "h.num.lead":"Uygulamanın kapsamını özetleyen temel bilgiler.",
-    "h.n1.h":"72",
-    "h.n1.p":"Planlama, mühendislik ve kalite için ayrı çalışan yapay zekâ ajanı.",
-    "h.n2.h":"3",
-    "h.n2.p":"Platform: macOS, Windows ve Linux.",
-    "h.n3.h":"7 gün",
-    "h.n3.p":"Ücretsiz ve tam sürüm deneme. Kart bilgisi istenmez.",
-    "h.n4.h":"0 TL",
-    "h.n4.p":"Aylık ücret. Lisans tek seferlik ve süresizdir.",
-    "h.how.h":"Nasıl çalışıyoruz",
-    "h.how.lead":"Ürünlerimizi geliştirirken uyduğumuz dört ilke.",
-    "h.w1.h":"Önce kullanıcının verisi",
-    "h.w1.p":"Bir özellik veriyi sunucuya göndermeyi gerektiriyorsa varsayılan olarak kapalı gelir ve açıkça izin istenir.",
-    "h.w2.h":"Küçük ekip, doğrudan destek",
-    "h.w2.p":"Geliştirici sorularınıza kendisi yanıt verir. Hata bildirimleri sonraki güncellemeye girer.",
-    "h.w3.h":"Abonelik yok",
-    "h.w3.p":"Bir kez ödersiniz. 1.x içindeki tüm güncellemeler lisansa dahildir; kullanmadığınız ay için ücret çıkmaz.",
-    "h.w4.h":"Sınırlarını söyleyen yazılım",
-    "h.w4.p":"Uygulamanın ne yapamadığını ve nerede hata yapabileceğini belgelerde açıkça yazarız.",
-    "h.news.h":"Son sürüm",
-    "h.news.lead":"VoyagerOne 1.0.14 macOS, Windows ve Linux için yayında.",
-    "h.nw1.h":"Durdur anında etki eder",
-    "h.nw1.p":"Düğmeye bastığınızda model çağrısı da kesilir; yeni mesaj hemen gönderilebilir.",
-    "h.nw2.h":"Daha güvenli filtreler",
-    "h.nw2.p":"Tehlikeli komutlar ve gizli dosyalar için koruma kapsamı genişletildi.",
-    "h.nw3.h":"Daha kararlı bulut bağlantısı",
-    "h.nw3.p":"Gemini için güncel model seçimi ve hız sınırında otomatik yeniden deneme eklendi.",
-    "h.nw.all":"Tüm sürüm notları",
-    "h.nw.dl":"macOS için indir",
-    "h.ft.privacy":"Gizlilik",
-    "h.ft.terms":"Koşullar",
-    "skip":"İçeriğe geç",
-  },
-  en: {
-    "h.nav.products":"Products",
-    "h.nav.about":"About",
-    "h.nav.support":"Support",
-    "h.nav.contact":"Contact",
-    "h.cta.products":"Our products",
-    "h.cta.contact":"Contact",
-    "h.hero.title":"We build<br>desktop<br>software.",
-    "h.hero.lead":"WAESNA is an independent software studio building desktop applications that need no subscription or internet connection. Our products run on Windows, macOS and Linux and keep your data on your own computer.",
-    "h.trust.1":"One-time license",
-    "h.trust.2":"Works offline",
-    "h.trust.3":"Windows, macOS, Linux",
-    "h.prod.h":"Our products",
-    "h.v1.tag":"Desktop AI application",
-    "h.v1.desc":"Works with local or cloud models; creates Word, Excel, PowerPoint and PDF files and handles file and code tasks.",
-    "h.once":" one-time",
-    "h.explore":"Details",
-    "h.about.h":"About us",
-    "h.about.p1":"WAESNA is an independent software studio building desktop software. We released our first product, VoyagerOne, in 2026. Developer: Eray Mert Özüduru.",
-    "h.about.p2":"We sell our products with a one-time license instead of a subscription. The applications can run without an internet connection, and your files and chats are not sent to our servers.",
-    "h.a1.h":"Data on your device",
-    "h.a1.p":"Files, chats and projects are stored only on your own computer.",
-    "h.a2.h":"One-time license",
-    "h.a2.p":"There is no monthly or yearly subscription. Updates within 1.x are included.",
-    "h.a3.h":"Offline use",
-    "h.a3.p":"Works without an internet connection with a local model. A connection is needed only for first activation, update checks and when using a cloud model.",
-    "h.a4.h":"Three platforms",
-    "h.a4.p":"Versions are available for Windows, macOS and Linux.",
-    "h.sup.h":"Support",
-    "h.sup.lead":"You can find information on installation, licensing and use below.",
-    "h.s1.h":"Frequently asked questions",
-    "h.s1.p":"VoyagerOne FAQ",
-    "h.s2.h":"Installation files",
-    "h.s2.p":"Download the latest version",
-    "h.s3.h":"Privacy",
-    "h.s3.p":"Privacy policy and notice",
-    "h.s4.h":"Terms of use",
-    "h.s4.p":"Read the terms of use",
-    "h.ct.h":"Contact",
-    "h.ct.p":"Write to us about licenses, invoices or technical support.",
-    "h.ft.c.h":"Contact","h.ft.c.p":"Email: voyageroneai@gmail.com. Write to this address about licenses, invoices and technical support.","h.ft.l.h":"VoyagerOne license","h.ft.l.p":"One-time payment, no expiry. Pro: 1 user, Team: 5, Company: 60 users. 1.x updates are free.","h.ft.r.h":"Trial and refunds","h.ft.r.p":"7-day free trial of the full version. Full refund if you cancel before the key is delivered; after delivery the right of withdrawal does not apply to digital products.",
-    "h.nav.news":"News",
-    "h.num.h":"VoyagerOne in numbers",
-    "h.num.lead":"The basic facts that outline the scope of the application.",
-    "h.n1.h":"72",
-    "h.n1.p":"Separate AI agents for planning, engineering and quality.",
-    "h.n2.h":"3",
-    "h.n2.p":"Platforms: macOS, Windows and Linux.",
-    "h.n3.h":"7 days",
-    "h.n3.p":"Free trial of the full version. No card details asked.",
-    "h.n4.h":"$0",
-    "h.n4.p":"Monthly fee. The license is one-time and has no expiry.",
-    "h.how.h":"How we work",
-    "h.how.lead":"Four principles we follow when building our products.",
-    "h.w1.h":"The user's data first",
-    "h.w1.p":"If a feature needs to send data to a server, it is off by default and asks for explicit permission.",
-    "h.w2.h":"Small team, direct support",
-    "h.w2.p":"The developer answers your questions personally. Bug reports go into the next update.",
-    "h.w3.h":"No subscription",
-    "h.w3.p":"You pay once. All updates within 1.x are included; there is no charge for months you do not use it.",
-    "h.w4.h":"Software that states its limits",
-    "h.w4.p":"We say plainly in our documentation what the application cannot do and where it can make mistakes.",
-    "h.news.h":"Latest release",
-    "h.news.lead":"VoyagerOne 1.0.14 is out for macOS, Windows and Linux.",
-    "h.nw1.h":"Stop takes effect instantly",
-    "h.nw1.p":"Pressing the button also cancels the model call, so a new message can be sent right away.",
-    "h.nw2.h":"Safer filters",
-    "h.nw2.p":"Protection for dangerous commands and secret files was extended.",
-    "h.nw3.h":"More stable cloud connection",
-    "h.nw3.p":"Added current model selection for Gemini and automatic retry on rate limits.",
-    "h.nw.all":"All release notes",
-    "h.nw.dl":"Download for macOS",
-    "h.ft.privacy":"Privacy",
-    "h.ft.terms":"Terms",
-    "skip":"Skip to content",
-  }
-};
-function homeLang(){ try{const s=localStorage.getItem("waesna_lang"); if(s==="tr"||s==="en")return s;}catch(e){} return (navigator.language||"en").toLowerCase().startsWith("tr")?"tr":"en"; }
-function applyLang(lang){
-  const d=H[lang]||H.en; document.documentElement.lang=lang;
-  document.querySelectorAll("[data-t]").forEach(el=>{const v=d[el.dataset.t]; if(v!=null)el.textContent=v;});
-  document.querySelectorAll("[data-th]").forEach(el=>{const v=d[el.dataset.th]; if(v!=null)el.innerHTML=v;});
-  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
-  try{localStorage.setItem("waesna_lang",lang);}catch(e){}
-}
-document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>applyLang(b.dataset.lang)));
-applyLang(homeLang());
-const C=typeof CONFIG!=='undefined'?CONFIG:{}; if(C.email){for(const id of ["mail","mailBig"]){const m=document.getElementById(id); m.href="mailto:"+C.email; m.textContent=C.email;}}
-document.getElementById("year").textContent=new Date().getFullYear();
-addEventListener("scroll",()=>document.getElementById("nav").classList.toggle("on",scrollY>8),{passive:true});
-</script>
+<script src="consent.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

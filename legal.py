@@ -78,7 +78,7 @@ def page(title, docs_by_lang, ids, version):
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 <style>{style()}</style></head><body>
-<nav class="nav on"><div class="wrap"><a class="logo" href="./"><img src="assets/waesna-mark.png" alt="" width="704" height="389">WAESNA</a><a class="back" href="./">← Ana sayfa</a></div></nav>
+<nav class="nav on"><div class="wrap"><a class="logo" href="./"><img src="assets/waesna-mark.png" alt="" width="704" height="466">WAESNA</a><a class="back" href="./">← Ana sayfa</a></div></nav>
 <main><p class="mono">VoyagerOne</p><h1>{html.escape(title)}</h1>
 <p class="meta">Yürürlük / effective: {version} · Eray Mert Özüduru · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 <div class="langbar"><a href="#tr">Türkçe</a><a href="#en">English</a></div>
