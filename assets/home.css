@@ -1,25 +1,24 @@
-@font-face{font-family:"Waesna";src:url("fonts/Waesna-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Waesna";src:url("fonts/Waesna-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Waesna";src:url("fonts/Waesna-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 
-@font-face{font-family:"Bricolage";src:url("fonts/bricolage-latin.woff2") format("woff2");font-weight:400 800;font-stretch:75% 100%;font-display:swap}
 
-:root{--ink:#0c0c0c;--soft:#4c4a47;--warm:#f2efea;--cool:#f4f4f4;--hero:#efe8dd;--accent:#ff8a1f;--ease:cubic-bezier(.2,.7,.2,1)}
+:root{--ink:#0c0c0c;--soft:#4c4a47;--warm:#f4f4f4;--cool:#f4f4f4;--hero:#f4f4f4;--accent:#ff8a1f;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--cool);color:var(--ink);font:400 17px/1.5 "Waesna",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--cool);color:var(--ink);font:400 17px/1.5 "Inter",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:60;background:#fff;padding:10px 14px}
 
-.bar{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(16px,4vw,48px);background:rgba(246,245,243,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(-101%);transition:transform .4s var(--ease)}
+.bar{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(16px,4vw,48px);background:rgba(244,244,244,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(-101%);transition:transform .4s var(--ease)}
 .bar.on,.bar:focus-within{transform:none}
-.brand{display:flex;align-items:center;gap:12px;font-family:"Bricolage",sans-serif;font-weight:700;font-size:21px;letter-spacing:-.035em;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Inter",sans-serif;font-weight:700;font-size:21px;letter-spacing:-.035em;text-decoration:none}
 .brand img{width:34px;height:auto}
 .bar nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,28px);font-size:15px}
 .bar nav>a{text-decoration:none}.bar nav>a:hover{text-decoration:underline;text-underline-offset:5px}
 .lang{display:flex;gap:2px}
-.lang button{border:0;background:none;font:500 13px "Waesna",sans-serif;padding:5px 8px;border-radius:6px;cursor:pointer;color:var(--soft)}
+.lang button{border:0;background:none;font:500 13px "Inter",sans-serif;padding:5px 8px;border-radius:6px;cursor:pointer;color:var(--soft)}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 
 .s{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;overflow:hidden}
@@ -27,12 +26,10 @@ a{color:inherit}
 .in-wrap{position:relative;width:min(1180px,100% - 40px);margin:0 auto;padding:80px 0;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 h1,h2,h3{font-weight:700;letter-spacing:-.03em;line-height:1.04}
 h1{font-size:clamp(46px,7.4vw,116px)}
-h2{font-size:clamp(34px,4.6vw,68px)}
-h2 em{font-style:normal;color:var(--accent)}
+h2{font-size:clamp(34px,4.6vw,68px);text-wrap:balance}
 h2.big{font-size:clamp(48px,7.6vw,112px)}
 .copy p{margin-top:clamp(18px,2.4vw,32px);font-size:clamp(17px,1.7vw,24px)}
-.copy .dash{display:flex;align-items:center;gap:16px}
-.dash::before{content:"";flex:none;width:48px;height:2px;background:var(--ink)}
+.copy .lead{max-width:34em;color:var(--soft);line-height:1.6;font-size:clamp(17px,1.4vw,21px)}
 .btn{display:inline-flex;justify-content:center;gap:10px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:11px 26px;transition:transform .2s var(--ease),background .2s,color .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.solid{background:var(--ink);color:#fff}
@@ -48,17 +45,17 @@ h2.big{font-size:clamp(48px,7.6vw,112px)}
 @keyframes wave{from{transform:rotate(0) scale(1)}to{transform:rotate(55deg) translate(2.5vmax,1.5vmax) scale(1.06)}}
 
 /* 1 · giriş: yatay afiş — solda ok uçlu panel, sağda masa fotoğrafı */
-.hero{background:#fff;place-items:center}
-.banner{position:relative;width:min(100% - 48px,1600px);aspect-ratio:2.15;max-height:84svh;display:grid;align-items:center;overflow:hidden}
-.photo{position:absolute;right:0;top:1%;width:55%;height:98%;object-fit:cover}
+.hero{background:var(--hero)}
+.banner{position:relative;width:100%;height:100vh;height:100svh;display:grid;align-items:center;overflow:hidden}
+.photo{position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:78% 50%}
 .wedge{position:absolute;inset:0 auto 0 0;width:60%;background:var(--hero);clip-path:polygon(0 0,76% 0,100% 50%,76% 100%,0 100%)}
 .hero .copy{position:relative;width:46%;padding-left:clamp(20px,3.4vw,64px)}
-.hero h1{font-family:"Bricolage",sans-serif;color:#21170f;font-size:clamp(34px,min(7.4vw,14svh),128px);line-height:1.18;letter-spacing:-.03em}
+.hero h1{font-family:"Inter",sans-serif;color:#21170f;font-size:clamp(34px,min(7.4vw,14svh),128px);line-height:1.18;letter-spacing:-.03em}
 .hero .brand{color:#21170f;font-size:clamp(20px,2.2vw,34px);margin:0 0 clamp(12px,3vh,36px)}
 .hero .brand img{width:1.6em}
-.down{position:absolute;left:50%;bottom:22px;width:14px;height:14px;margin-left:-7px;border:solid #21170f;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.js .photo{transform:translateX(5%);opacity:0;transition:transform 1.4s var(--ease),opacity 1s}
-.js .hero.in .photo{transform:none;opacity:1}
+.down{position:absolute;left:23%;bottom:22px;width:14px;height:14px;margin-left:-7px;border:solid #21170f;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.js .photo{transform:scale(1.08);transform-origin:100% 50%;transition:transform 1.6s var(--ease)}
+.js .hero.in .photo{transform:none}
 
 /* simgeler */
 .art{width:min(100%,360px);justify-self:center;height:auto;overflow:visible}
@@ -157,7 +154,7 @@ h2.big{font-size:clamp(48px,7.6vw,112px)}
 .dl b{font-size:20px}.dl span{font-size:13px;color:var(--soft)}
 .dl.mine{border-color:var(--ink)}.dl .yours{font-weight:500;color:var(--ink)}
 .dl[aria-disabled]{opacity:.5;pointer-events:none}
-button.btn{font:500 15px "Waesna",sans-serif;background:#fff;color:var(--ink);cursor:pointer}
+button.btn{font:500 15px "Inter",sans-serif;background:#fff;color:var(--ink);cursor:pointer}
 button.btn.solid{background:var(--ink);color:#fff}button.btn.line:hover{background:var(--ink);color:#fff}
 
 footer{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding:20px clamp(16px,4vw,48px) 24px;border-top:1px solid #e2e2e2;font-size:14px;color:var(--soft)}
@@ -171,7 +168,7 @@ footer button{border:0;background:none;font:inherit;color:inherit;text-decoratio
   .a-lap,.a-hub{width:min(100%,360px)}
   .bar nav>a:first-child{display:none}
   .bar .brand{font-size:0}
-  .banner{width:100%;height:100svh;max-height:none;aspect-ratio:auto;align-items:start}
+  .banner{align-items:start}
   .hero .copy{width:100%;padding:6svh 24px 0}
   .wedge{inset:0 0 auto;width:100%;height:52%;z-index:0;clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%)}
   .photo{top:auto;bottom:0;width:100%;height:58%}
@@ -189,7 +186,7 @@ footer button{border:0;background:none;font:inherit;color:inherit;text-decoratio
 .rq{margin:auto;width:min(560px,calc(100vw - 32px));border:1.5px solid var(--ink);border-radius:14px;padding:0;background:#fff;color:var(--ink)}
 .rq::backdrop{background:rgba(0,0,0,.55)}
 .rq form{padding:clamp(22px,4vw,36px);display:grid;gap:16px}
-.rq h3{font:700 30px/1.05 "Waesna",sans-serif;letter-spacing:-.018em}
+.rq h3{font:700 30px/1.05 "Inter",sans-serif;letter-spacing:-.018em}
 .rq .lead{font-size:15px;color:var(--soft)}
 .rq label{display:grid;gap:6px;font-size:14px;font-weight:500}
 .rq input,.rq select,.rq textarea{font:inherit;font-weight:400;padding:11px 0;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;background:transparent;color:var(--ink)}
