@@ -77,7 +77,7 @@ const H = {
     "dl.soon": "Yakında",
     "dl.yours": "Sisteminiz",
     "dl.mac": ".dmg · Apple Silicon",
-    "dl.win": ".zip · 64 bit",
+    "dl.win": ".exe kurulum · 64 bit",
     "dl.lin": ".tar.gz · 64 bit",
     "dl.h": "İndir"
   },
@@ -158,7 +158,7 @@ const H = {
     "dl.soon": "Coming soon",
     "dl.yours": "Your system",
     "dl.mac": ".dmg · Apple Silicon",
-    "dl.win": ".zip · 64-bit",
+    "dl.win": ".exe installer · 64-bit",
     "dl.lin": ".tar.gz · 64-bit",
     "dl.h": "Download"
   }

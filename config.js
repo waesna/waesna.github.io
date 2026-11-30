@@ -38,7 +38,7 @@ const CONFIG = {
      Boş bırakılan platform "yakında" olarak görünür.                    */
   downloads: {
     mac:     "https://waesna.github.io/downloads/VoyagerOne-1.0.19-macOS.dmg",
-    windows: "https://waesna.github.io/downloads/VoyagerOne-1.0.19-Windows.zip",
+    windows: "https://waesna.github.io/downloads/VoyagerOne-1.0.19-Windows-Setup.exe",
     linux:   "https://waesna.github.io/downloads/VoyagerOne-1.0.19-Linux.tar.gz"
   },
 
