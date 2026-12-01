@@ -20,8 +20,8 @@ const H = {
     "loc.p": "Voyager Cihazınızda<br>Yerel Olarak Çalışır.",
     "do.h": "Sadece cevap vermez,<br>işinizi yapar.",
     "do.p": "VoyagerOne, bilgisayarınızı kontrol ederek<br>işlerinizi otomatik olarak tamamlar.",
-    "ex.h": "Bilgisayarınızda<br>72 Farklı Uzman<br>Aynı Anda Çalışsın.",
-    "ex.p": "Tek tıkla emrinize amade<br>72 kişilik bir dijital ekip.",
+    "ex.h": "Bilgisayarınızda<br>En Fazla 72 Uzman<br>Birlikte Çalışsın.",
+    "ex.p": "32 GB ve üzeri bellekte 72,<br>daha azında 12 kişilik dijital ekip.",
     "pl.h": "Planlarımız",
     "pl.p": "İhtiyaçlarınıza en uygun planı seçin.",
     "pl.popular": "En Popüler",
@@ -81,6 +81,7 @@ const H = {
     "dl.mac": ".dmg · Apple Silicon",
     "dl.win": ".exe kurulum · 64 bit",
     "dl.lin": ".tar.gz · 64 bit",
+    "dl.req": "<b>Gereksinimler</b><br>Mac: Apple Silicon, macOS 14 veya üzeri · Windows 10/11, 64 bit · Linux 64 bit: Ubuntu 24.04 veya üzeri, WebKitGTK 4.1<br>En az 8 GB bellek. Ürün hattı 32 GB altında en fazla 12, 32 GB ve üzerinde en fazla 72 uzmanla çalışır.<br>Bulut modeli için internet; yerel model için ayrıca 2–65 GB boş disk.",
     "dl.h": "İndir"
   },
   "en": {
@@ -103,8 +104,8 @@ const H = {
     "loc.p": "Voyager runs locally<br>on your device.",
     "do.h": "It doesn't just answer,<br>it does the work.",
     "do.p": "VoyagerOne controls your computer<br>and completes your tasks automatically.",
-    "ex.h": "Put 72 Different<br>Experts To Work<br>On Your Computer.",
-    "ex.p": "A digital team of 72,<br>ready with one click.",
+    "ex.h": "Put Up To<br>72 Experts To Work<br>On Your Computer.",
+    "ex.p": "A digital team of 72 with 32 GB of memory<br>or more, 12 with less.",
     "pl.h": "Our Plans",
     "pl.p": "Choose the plan that fits you.",
     "pl.popular": "Most Popular",
@@ -164,6 +165,7 @@ const H = {
     "dl.mac": ".dmg · Apple Silicon",
     "dl.win": ".exe installer · 64-bit",
     "dl.lin": ".tar.gz · 64-bit",
+    "dl.req": "<b>Requirements</b><br>Mac: Apple Silicon, macOS 14 or later · Windows 10/11, 64-bit · Linux 64-bit: Ubuntu 24.04 or later, WebKitGTK 4.1<br>At least 8 GB of memory. The product line runs at most 12 specialists below 32 GB, and at most 72 with 32 GB or more.<br>Cloud models need internet; local models need another 2–65 GB of free disk.",
     "dl.h": "Download"
   }
 };

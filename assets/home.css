@@ -147,6 +147,7 @@ h2.big{font-size:clamp(48px,7.6vw,112px)}
 .bar.fixed+main>.s:first-child .in-wrap{padding-top:112px}
 .last{grid-template-rows:1fr auto}.last footer{position:relative}
 .dl-s{grid-template-rows:1fr auto}
+.dl-req{max-width:820px;margin:26px auto 0;text-align:center;font-size:13px;line-height:1.7;color:var(--soft)}
 .dl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:820px;margin:40px auto 0}
 .dl{display:grid;justify-items:center;gap:8px;padding:28px 16px;background:#fff;border:1.5px solid transparent;border-radius:18px;text-decoration:none;box-shadow:0 10px 34px rgba(0,0,0,.07);transition:transform .25s var(--ease),border-color .25s}
 .dl:hover{transform:translateY(-4px);border-color:var(--ink)}
