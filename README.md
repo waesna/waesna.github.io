@@ -1,57 +1,21 @@
-# WAESNA — kurumsal site
+# White Box — siber güvenlik tanıtım sitesi
 
-Statik site. Derleme adımı, bağımlılık ve build aracı **yok** — `index.html`
-dosyasını düzenleyip commit'lemen yeterli, GitHub Pages birkaç dakikada yayınlar.
-
-## Dosyalar
+Statik site. Derleme adımı ve bağımlılık **yok**.
 
 | Dosya | Ne işe yarar |
 |---|---|
-| `index.html` | **Sitenin tamamı.** İçerik, stil ve script tek dosyada. |
-| `privacy.html`, `terms.html` | Yasal sayfalar — `legal.py` üretir, elle düzenleme. |
-| `legal.py` | Yasal metinleri VoyagerOne.py'den alıp sayfalara çevirir. |
-| `assets/waesna-mark.png` | Şirket logosu (şeffaf zemin) |
-| `404.html` | Hatalı adreslerde çıkan markalı sayfa |
+| `index.html` | Sayfanın içeriği |
+| `assets/style.css` | Tek stil dosyası (fontlar ve renkler en üstte) |
+| `assets/img/` | Fotoğraflar (Unsplash, ücretsiz lisans), her biri 1000 ve 2200 px |
+| `assets/fonts/` | Big Shoulders Display + Atkinson Hyperlegible (SIL OFL, yerelde) |
+| `assets/whitebox-logo.svg` | Logo, `White Box.cdr` dosyasından vektör olarak çıkarıldı |
+| `404.html` | Hatalı adreslerde çıkan sayfa |
 
-## Ayarlar
+## Yayınlama (GitHub Pages)
 
-`index.html` dosyasının altındaki `CONFIG` bloğu tek ayar yeri:
-
-```js
-const CONFIG = {
-  email: "voyageroneai@gmail.com",
-  version: "1.0.0",
-  buy:       { pro: "", team: "", company: "" },   // ödeme sayfası linkleri
-  downloads: { mac: "", windows: "", linux: "" }   // GitHub Releases linkleri
-};
-```
-
-Boş bırakılan alan kırık görünmez: satın alma düğmesi e-postaya döner,
-indirme kartı "yakında" olur.
-
-## Yasal sayfaları güncelle
-
-VoyagerOne.py içindeki metinler değiştiyse:
-
-```bash
-python3 legal.py
-```
-
-## ⚠️ Güvenlik
-
-Bu depo herkese açık. `index.html` içine yazdığın her şeyi herkes okuyabilir.
-
-- ✅ Ödeme sayfası **linki**, indirme linki — açık olması normal
-- ❌ Ödeme sağlayıcısının **secret/API key**'i — buraya asla yazma
-- ❌ SMTP şifresi, lisans imzalama anahtarı — asla
-
-## Güncelleme
-
-```bash
-git add -A && git commit -m "içerik güncellendi" && git push
-```
-
-Push'tan 1–2 dakika sonra site canlı olur.
+Adres: `https://whiteboxcybersecurity.github.io`. GitHub kuruluşunun adı
+**whiteboxcybersecurity**, depo adı **whiteboxcybersecurity.github.io** olmalı.
+Değişiklikleri `main` dalına gönderince site birkaç dakika içinde güncellenir.
 
 ## Yerelde önizleme
 
